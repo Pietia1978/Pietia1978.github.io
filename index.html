@@ -1,1 +1,51 @@
-"Hello World" 
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17634b">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>Odkrywcy przyrody</title>
+</head>
+<body>
+  <header class="app-header">
+    <img src="icon-192.png" alt="" width="42" height="42">
+    <h1>Odkrywcy przyrody</h1>
+  </header>
+  <div class="workspace">
+    <aside class="rail subject-rail" aria-labelledby="subjects-heading">
+      <h2 id="subjects-heading">Przedmioty</h2>
+      <nav id="subjects" class="rail-list" aria-labelledby="subjects-heading"></nav>
+    </aside>
+    <aside class="rail" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Tematy</h2>
+      <nav id="topics" class="rail-list" aria-labelledby="topics-heading"></nav>
+    </aside>
+    <aside class="rail" aria-labelledby="activities-heading">
+      <h2 id="activities-heading">Aktywności</h2>
+      <nav id="nav" class="rail-list" aria-labelledby="activities-heading"></nav>
+    </aside>
+    <main>
+      <article id="panel" aria-label="Wybrana aktywność"></article>
+      <p id="status"></p>
+      <details>
+        <summary>Pakiety treści</summary>
+        <p>Wczytaj dodatkowy pakiet JSON zgodny ze schematem pack.json.</p>
+        <input type="file" id="import" accept=".json" aria-label="Plik pakietu treści">
+        <button id="default-pack" type="button">Przywróć pakiet wbudowany</button>
+        <p id="pack-status" role="status"></p>
+      </details>
+    </main>
+  </div>
+  <script src="icons.js"></script>
+  <script src="answer-summary.js"></script>
+  <script src="web-board.js"></script>
+  <script src="class-photo.js"></script>
+  <script src="history.js"></script>
+  <script src="progress.js"></script>
+  <script src="pairs.js"></script>
+  <script src="flashcards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

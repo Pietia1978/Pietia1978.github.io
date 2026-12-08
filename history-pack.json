@@ -1,0 +1,2627 @@
+{
+  "id": "historia-1",
+  "subject": "history",
+  "title": "Historia · Z najdawniejszych dziejów",
+  "lessons": [
+    {
+      "id": "0",
+      "unit": "Z najdawniejszych dziejów",
+      "title": "Jak żyli pierwsi ludzie?",
+      "pages": "60–65",
+      "note": "Podręcznik pokazuje cztery grupy w kolejności ich pojawienia się: australopitek, człowiek zręczny, człowiek wyprostowany i człowiek rozumny. Australopiteki żyły w Afryce już około 4 milionów lat temu. W ilustracji korzystają z gałęzi i kamieni, a człowiek zręczny wyrabia proste narzędzia kamienne. Człowiek wyprostowany jest powiązany z używaniem ognia i oszczepu. Przy człowieku rozumnym podręcznik pokazuje łuk, a z jego znacznie późniejszymi dziejami wiąże stałe osady i narzędzia z żelaza. Ta kolejność mówi, kto pojawił się wcześniej. Nie jest drzewem pokrewieństwa. Człowiek rozumny pojawił się w Afryce około 300 tysięcy lat temu. Najdawniejsi ludzie zdobywali żywność przez polowanie i zbieractwo, a ogień dawał ciepło i pozwalał przygotowywać posiłki. Około 10 tysięcy lat p.n.e. w Żyznym Półksiężycu zaczęła się zmiana związana z rolnictwem. Uprawa roślin i hodowla pozwoliły wielu grupom mieszkać w jednym miejscu. Z części osad rozwinęły się pierwsze miasta.",
+      "cards": [
+        [
+          "Australopitek",
+          "Na ilustracji z podręcznika posługuje się gałęziami i kamieniami."
+        ],
+        [
+          "Człowiek zręczny (Homo habilis)",
+          "W podręczniku wyrabia proste narzędzia z kamienia."
+        ],
+        [
+          "Człowiek wyprostowany (Homo erectus)",
+          "W podręczniku używa ognia i oszczepu oraz porusza się w pełni wyprostowany."
+        ],
+        [
+          "Człowiek rozumny (Homo sapiens)",
+          "Nasz gatunek. Pojawił się w Afryce około 300 tysięcy lat temu. Na ilustracji jest pokazany z łukiem."
+        ],
+        [
+          "Prehistoria",
+          "Czasy przed wynalezieniem pisma."
+        ],
+        [
+          "Koczowniczy tryb życia",
+          "Częsta zmiana miejsca pobytu, na przykład w poszukiwaniu pożywienia."
+        ],
+        [
+          "Osiadły tryb życia",
+          "Stałe zamieszkanie, często w pobliżu pól uprawnych."
+        ],
+        [
+          "Rewolucja neolityczna",
+          "Stopniowe przejście od polowań i zbieractwa do uprawy roślin, hodowli i życia w stałych osadach."
+        ],
+        [
+          "Żyzny Półksiężyc",
+          "Obszar w południowo-zachodniej Azji, związany z początkami rolnictwa."
+        ],
+        [
+          "Jerycho",
+          "Jedno z najstarszych zamieszkanych miast świata."
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Gdzie żyli najdawniejsi przedstawiciele człowieka rozumnego?",
+          "answer": "W Afryce.",
+          "distractors": [
+            "W Azji.",
+            "W Europie.",
+            "W Australii."
+          ]
+        },
+        {
+          "prompt": "Jak ludzie najczęściej zdobywali pokarm przed początkiem rolnictwa?",
+          "answer": "Polowali i zbierali dziko rosnące rośliny.",
+          "distractors": [
+            "Uprawiali zboże i hodowali owce.",
+            "Zbierali zboże z własnych pól i hodowali kozy.",
+            "Kupowali żywność na miejskich targach."
+          ]
+        },
+        {
+          "prompt": "Co umożliwiło wielu ludziom osiedlenie się blisko pól?",
+          "answer": "Uprawa roślin i hodowla zwierząt.",
+          "distractors": [
+            "Doskonalenie polowań na wędrujące stada.",
+            "Opanowanie ognia i przeprowadzki w chłodniejsze rejony.",
+            "Zastąpienie stałych domów obozami sezonowymi."
+          ]
+        },
+        {
+          "prompt": "Kiedy według osi czasu rozpoczął się rozwój rolnictwa w Żyznym Półksiężycu?",
+          "answer": "Około 10 000 lat p.n.e.",
+          "distractors": [
+            "Około 3500 lat p.n.e.",
+            "Około 3000 lat p.n.e.",
+            "Około 2500 lat p.n.e."
+          ]
+        },
+        {
+          "prompt": "Dlaczego pierwszym rolnikom opłacało się zostać blisko pola?",
+          "answer": "Mogli opiekować się uprawą od siewu do zbiorów.",
+          "distractors": [
+            "Mogli co roku szukać nowego stada do upolowania.",
+            "Mogli zbierać tylko rośliny dziko rosnące przy trasie wędrówki.",
+            "Mogli po każdym siewie przenieść całą osadę bez utraty upraw."
+          ]
+        },
+        {
+          "prompt": "Które miasto podręcznik podaje jako jedno z najstarszych zamieszkanych miast?",
+          "answer": "Jerycho.",
+          "distractors": [
+            "Babilon.",
+            "Rzym.",
+            "Gizę."
+          ]
+        },
+        {
+          "prompt": "Którą grupę podręcznik łączy z używaniem znalezionych gałęzi i kamieni? (Schemat przodków człowieka, s. 60–61.)",
+          "answer": "Australopitek",
+          "distractors": [
+            "Człowiek zręczny (Homo habilis)",
+            "Człowiek wyprostowany (Homo erectus)",
+            "Człowiek rozumny (Homo sapiens)"
+          ]
+        },
+        {
+          "prompt": "Którą grupę podręcznik łączy z wyrabianiem prostych narzędzi kamiennych? (Schemat przodków człowieka, s. 60–61.)",
+          "answer": "Człowiek zręczny (Homo habilis)",
+          "distractors": [
+            "Australopitek",
+            "Człowiek wyprostowany (Homo erectus)",
+            "Człowiek rozumny (Homo sapiens)"
+          ]
+        },
+        {
+          "prompt": "Którą grupę podręcznik łączy z używaniem ognia i oszczepu? (Schemat przodków człowieka, s. 60–61.)",
+          "answer": "Człowiek wyprostowany (Homo erectus)",
+          "distractors": [
+            "Australopitek",
+            "Człowiek zręczny (Homo habilis)",
+            "Człowiek rozumny (Homo sapiens)"
+          ]
+        },
+        {
+          "prompt": "Którą grupę podręcznik łączy z używaniem łuku? (Schemat przodków człowieka, s. 60–61.)",
+          "answer": "Człowiek rozumny (Homo sapiens)",
+          "distractors": [
+            "Australopitek",
+            "Człowiek zręczny (Homo habilis)",
+            "Człowiek wyprostowany (Homo erectus)"
+          ]
+        },
+        {
+          "prompt": "Która z podanych grup pojawiła się najwcześniej?",
+          "answer": "Australopitek",
+          "distractors": [
+            "Człowiek zręczny (Homo habilis)",
+            "Człowiek wyprostowany (Homo erectus)",
+            "Człowiek rozumny (Homo sapiens)"
+          ]
+        }
+      ],
+      "conceptPhotos": {
+        "Australopitek": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg/500px-Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg",
+            "author": "120",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+            "alt": "Odlew fragmentów szkieletu Lucy, australopiteka z gatunku Australopithecus afarensis.",
+            "caption": "Odlew fragmentów szkieletu Lucy, australopiteka z gatunku Australopithecus afarensis."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Australopithecus_afarensis_Naturhistorisches_Museum_Wenen_7-06-2023_11-13-12.jpg/330px-Australopithecus_afarensis_Naturhistorisches_Museum_Wenen_7-06-2023_11-13-12.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Australopithecus_afarensis_Naturhistorisches_Museum_Wenen_7-06-2023_11-13-12.jpg",
+            "author": "Paul Hermans",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "alt": "Muzealna rekonstrukcja wyglądu australopiteka z gatunku Australopithecus afarensis.",
+            "caption": "Tak mógł wyglądać australopitek. Na zdjęciu rekonstrukcja z Muzeum Historii Naturalnej w Wiedniu."
+          }
+        ],
+        "Człowiek zręczny (Homo habilis)": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Homo_habilis_KNM_ER_1813.jpg/500px-Homo_habilis_KNM_ER_1813.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Homo_habilis_KNM_ER_1813.jpg",
+            "author": "Akrasia25",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Czaszka Homo habilis odnaleziona w Kenii.",
+            "caption": "Czaszka Homo habilis odnaleziona w Kenii."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oldowan_toolkit.jpg/500px-Oldowan_toolkit.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg",
+            "author": "Suyash Dwivedi",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Przykłady prehistorycznych narzędzi kamiennych kultury olduwajskiej. Sam kształt narzędzia nie wskazuje pewnie jego twórcy.",
+            "caption": "Przykłady prehistorycznych narzędzi kamiennych kultury olduwajskiej. Sam kształt narzędzia nie wskazuje pewnie jego twórcy."
+          },
+          {
+            "url": "https://www.donsmaps.com/images37/dsc00409habilishippodiorama.jpg",
+            "source": "https://donsmaps.com/habilis.html",
+            "author": "Don Hitchcock (2018)",
+            "alt": "Diorama przedstawiająca Homo habilis przy martwym hipopotamie.",
+            "caption": "Homo habilis przy martwym hipopotamie. Diorama z Pawilonu Anthropos Muzeum Morawskiego w Brnie."
+          }
+        ],
+        "Człowiek wyprostowany (Homo erectus)": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Turkana_boy_by_Mauricio_Ant%C3%B3n.jpg/500px-Turkana_boy_by_Mauricio_Ant%C3%B3n.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Turkana_boy_by_Mauricio_Ant%C3%B3n.jpg",
+            "author": "Mauricio Antón, published with Alan Turner",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "alt": "Szkielet i rekonstrukcja wyglądu młodego Homo erectus znad jeziora Turkana.",
+            "caption": "Szkielet i rekonstrukcja wyglądu młodego Homo erectus znad jeziora Turkana."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Homo_erectus%2C_The_Natural_History_Museum_Vienna%2C_20210730_1228_1282.jpg/330px-Homo_erectus%2C_The_Natural_History_Museum_Vienna%2C_20210730_1228_1282.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Homo_erectus%2C_The_Natural_History_Museum_Vienna%2C_20210730_1228_1282.jpg",
+            "author": "Jakub Hałun",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "alt": "Muzealna rekonstrukcja wyglądu człowieka wyprostowanego (Homo erectus).",
+            "caption": "Tak mógł wyglądać człowiek wyprostowany. Model z Muzeum Historii Naturalnej w Wiedniu."
+          }
+        ],
+        "Człowiek rozumny (Homo sapiens)": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Jebel_Irhoud-1_NMNH.jpg/500px-Jebel_Irhoud-1_NMNH.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg",
+            "author": "Jonathan Chen",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Odlew czaszki wczesnego Homo sapiens z Jebel Irhoud w Maroku.",
+            "caption": "Odlew czaszki wczesnego Homo sapiens z Jebel Irhoud w Maroku."
+          },
+          {
+            "url": "https://www.artslookup.com/images/hunter-gatherer.jpg",
+            "source": "https://www.artslookup.com/prehistoric/modern-humans.html",
+            "author": "South African Tourism (za ArtsLookUp)",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "alt": "Arri Raats ze społeczności San na Kalahari.",
+            "caption": "Arri Raats ze społeczności San na Kalahari. To zdjęcie z 2015 roku, które towarzyszy omówieniu łowiectwa i zbieractwa."
+          }
+        ],
+        "Prehistoria": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oldowan_toolkit.jpg/500px-Oldowan_toolkit.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg",
+            "author": "Suyash Dwivedi",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Narzędzia kamienne z czasów przed wynalezieniem pisma.",
+            "caption": "Narzędzia kamienne z czasów przed wynalezieniem pisma."
+          }
+        ],
+        "Koczowniczy tryb życia": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Paleolithic_tent.jpg/500px-Paleolithic_tent.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Paleolithic_tent.jpg",
+            "author": "Michal Maňas",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "alt": "Współczesna rekonstrukcja przenośnego schronienia z paleolitu.",
+            "caption": "Współczesna rekonstrukcja przenośnego schronienia z paleolitu."
+          }
+        ],
+        "Osiadły tryb życia": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg/500px-Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "author": "Radosław Botev",
+            "license": "CC BY 3.0 pl",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+            "alt": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze.",
+            "caption": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze."
+          }
+        ],
+        "Rewolucja neolityczna": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Centres_of_origin_and_spread_of_agriculture_labelled.svg/500px-Centres_of_origin_and_spread_of_agriculture_labelled.svg.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Centres_of_origin_and_spread_of_agriculture_labelled.svg",
+            "author": "Ian Alexander",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Mapa przybliżonych obszarów, w których rozwinęło się rolnictwo.",
+            "caption": "Mapa przybliżonych obszarów, w których rozwinęło się rolnictwo."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg/500px-Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "author": "Radosław Botev",
+            "license": "CC BY 3.0 pl",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+            "alt": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze.",
+            "caption": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze."
+          }
+        ],
+        "Żyzny Półksiężyc": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Map_of_fertile_crescent.svg/500px-Map_of_fertile_crescent.svg.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Map_of_fertile_crescent.svg",
+            "author": "Nafsadh",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Mapa Żyznego Półksiężyca w Azji Zachodniej i wschodniej części obszaru Morza Śródziemnego.",
+            "caption": "Mapa Żyznego Półksiężyca w Azji Zachodniej i wschodniej części obszaru Morza Śródziemnego."
+          }
+        ],
+        "Jerycho": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tell_es-Sultan_location_map.png/500px-Tell_es-Sultan_location_map.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan_location_map.png",
+            "author": "Girlwhoclimbs",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Mapa położenia stanowiska Tell es-Sultan w Jerychu.",
+            "caption": "Mapa położenia stanowiska Tell es-Sultan w Jerychu."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tell_es-Sultan.jpg/500px-Tell_es-Sultan.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan.jpg",
+            "author": "Reinhard Dietrich",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Ruiny starożytnej zabudowy na stanowisku Tell es-Sultan.",
+            "caption": "Ruiny starożytnej zabudowy na stanowisku Tell es-Sultan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "1",
+      "unit": "Z najdawniejszych dziejów",
+      "title": "Pierwsze cywilizacje",
+      "pages": "66–69",
+      "note": "Mezopotamia leżała nad Tygrysem i Eufratem. Kanały dostarczały wodę także na pola oddalone od rzek. Sumerowie zakładali miasta-państwa, takie jak Ur, i wznieśli w nich świątynie zwane zikkuratami. Rozwijali pismo, rachubę czasu i transport. Później w Mezopotamii wzrosła potęga Babilonii, której władca Hammurabi polecił spisać prawa.",
+      "cards": [
+        [
+          "Mezopotamia",
+          "Kraina związana z Tygrysem i Eufratem."
+        ],
+        [
+          "Miasto-państwo",
+          "Samodzielne miasto wraz z terenami, które mu podlegały."
+        ],
+        [
+          "Zikkurat",
+          "Schodkowa, wielopoziomowa budowla świątynna w Mezopotamii."
+        ],
+        [
+          "Ur",
+          "Jedno z najstarszych sumeryjskich miast."
+        ],
+        [
+          "Babilon",
+          "Stolica Babilonii położona nad Eufratem."
+        ],
+        [
+          "Kodeks Hammurabiego",
+          "Zbiór praw spisany na polecenie króla Babilonii."
+        ],
+        [
+          "System sześćdziesiętny",
+          "Sposób liczenia oparty na liczbie 60. Jego ślady widać w dzisiejszym pomiarze czasu."
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Między którymi rzekami leżało serce Mezopotamii?",
+          "answer": "Między Tygrysem a Eufratem.",
+          "distractors": [
+            "Między Nilem a Jordanem.",
+            "Między Eufratem a Jordanem.",
+            "Między Nilem a Eufratem."
+          ]
+        },
+        {
+          "prompt": "Co odróżniało miasto-państwo od wsi otaczających miasto?",
+          "answer": "Miasto wraz z okolicą stanowiło samodzielny organizm polityczny.",
+          "distractors": [
+            "Każda wieś miała władzę nad wszystkimi pobliskimi miastami.",
+            "Miasto było tylko częścią jednej wspólnej osady bez własnej władzy.",
+            "Miasto tworzyły wyłącznie domy i pola bez żadnego ośrodka władzy."
+          ]
+        },
+        {
+          "prompt": "Jaką funkcję pełnił zikkurat?",
+          "answer": "Był budowlą świątynną.",
+          "distractors": [
+            "Był grobowcem faraona.",
+            "Był pałacem królewskim.",
+            "Był bramą w murach miasta."
+          ]
+        },
+        {
+          "prompt": "Który współczesny przykład przypomina sumeryjski system sześćdziesiętny?",
+          "answer": "Godzina ma 60 minut.",
+          "distractors": [
+            "Rok ma 12 miesięcy.",
+            "Tydzień ma 7 dni.",
+            "Jeden metr ma 100 centymetrów."
+          ]
+        },
+        {
+          "prompt": "Kto polecił spisać prawa w Babilonii?",
+          "answer": "Hammurabi.",
+          "distractors": [
+            "Tutenchamon.",
+            "Cheops.",
+            "Menes."
+          ]
+        },
+        {
+          "prompt": "Po co w Mezopotamii kopano kanały nawadniające?",
+          "answer": "Żeby doprowadzić wodę do pól oddalonych od rzeki.",
+          "distractors": [
+            "Żeby całkowicie odciąć pola od rzeki.",
+            "Żeby wyznaczyć granice między wszystkimi miastami-państwami.",
+            "Żeby zastąpić uprawy transportem towarów."
+          ]
+        }
+      ],
+      "conceptPhotos": {
+        "Mezopotamia": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mezopot%C3%A1mia.jpg/500px-Mezopot%C3%A1mia.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Mezopot%C3%A1mia.jpg",
+            "author": "Norway.today ( talk · contribs )",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "alt": "Mapa Mezopotamii i miejsc położonych w pobliżu Tygrysu i Eufratu.",
+            "caption": "Mapa Mezopotamii i miejsc położonych w pobliżu Tygrysu i Eufratu."
+          }
+        ],
+        "Miasto-państwo": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ur_plan.png/500px-Ur_plan.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Ur_plan.png",
+            "author": "Zunkir",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "alt": "Plan stanowiska archeologicznego w Ur, przykładowym sumeryjskim mieście-państwie.",
+            "caption": "Plan stanowiska archeologicznego w Ur, przykładowym sumeryjskim mieście-państwie."
+          }
+        ],
+        "Zikkurat": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ziggurat_of_Ur_Iraq.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Iraq.jpg",
+            "author": "Russell Petcoff",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Zikkurat w Ur, wzniesiony w starożytności. Dzisiejszy wygląd uwzględnia prace rekonstrukcyjne.",
+            "caption": "Zikkurat w Ur, wzniesiony w starożytności. Dzisiejszy wygląd uwzględnia prace rekonstrukcyjne."
+          }
+        ],
+        "Ur": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ur_plan.png/500px-Ur_plan.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Ur_plan.png",
+            "author": "Zunkir",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "alt": "Plan głównych zabytków starożytnego miasta Ur.",
+            "caption": "Plan głównych zabytków starożytnego miasta Ur."
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ziggurat_of_Ur_Iraq.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Iraq.jpg",
+            "author": "Russell Petcoff",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Zikkurat w Ur, wzniesiony w starożytności. Dzisiejszy wygląd uwzględnia prace rekonstrukcyjne.",
+            "caption": "Zikkurat w Ur, wzniesiony w starożytności. Dzisiejszy wygląd uwzględnia prace rekonstrukcyjne."
+          }
+        ],
+        "Babilon": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Smith_Ancient_Atlas_Babylon.jpg/500px-Smith_Ancient_Atlas_Babylon.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Smith_Ancient_Atlas_Babylon.jpg",
+            "author": "William Smith (1813-1893)",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Plan ruin Babilonu i jego okolic.",
+            "caption": "Plan ruin Babilonu i jego okolic."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ishtar_gate_in_Pergamon_museum.jpg/330px-Ishtar_gate_in_Pergamon_museum.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Ishtar_gate_in_Pergamon_museum.jpg",
+            "author": "Avi1111 dr. avishai teicher",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Muzealna rekonstrukcja starożytnej bramy babilońskiej, z zachowanych cegieł.",
+            "caption": "Muzealna rekonstrukcja starożytnej bramy babilońskiej, z zachowanych cegieł."
+          }
+        ],
+        "Kodeks Hammurabiego": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/500px-Code_of_Hammurabi_Louvre_Museum.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg",
+            "author": "Gil Dbd",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw.",
+            "caption": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw."
+          }
+        ],
+        "System sześćdziesiętny": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sexagesimal-1b-sumeris.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Sexagesimal-1b-sumeris.jpg",
+            "author": "The original uploader was Griba2010 at Catalan Wikipedia .",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Współczesne zestawienie sumeryjskich znaków liczbowych.",
+            "caption": "Współczesne zestawienie sumeryjskich znaków liczbowych."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "unit": "Z najdawniejszych dziejów",
+      "title": "W starożytnym Egipcie",
+      "pages": "70–73",
+      "note": "Starożytne państwo egipskie rozwinęło się nad Nilem w północno-wschodniej Afryce. Wylewy zostawiały na polach żyzny muł, a kanały rozprowadzały wodę dalej od rzeki. Dolny Egipt leżał na północy przy delcie. Górny Egipt znajdował się na południu, w górę rzeki. Na czele społeczeństwa stał faraon, a poszczególne grupy miały różne zadania i prawa.",
+      "cards": [
+        [
+          "Nil",
+          "Rzeka, nad którą rozwinął się starożytny Egipt."
+        ],
+        [
+          "Delta Nilu",
+          "Obszar u ujścia rzeki do morza, gdzie Nil rozdziela się na odnogi."
+        ],
+        [
+          "Dolny Egipt",
+          "Północna część kraju przy ujściu Nilu."
+        ],
+        [
+          "Górny Egipt",
+          "Południowa część kraju, położona w górę Nilu."
+        ],
+        [
+          "Faraon",
+          "Władca Egiptu. Dowodził wojskiem, ustanawiał prawa i miał funkcje religijne."
+        ],
+        [
+          "Urzędnik",
+          "Pomagał zarządzać państwem i prowadził zapisy."
+        ],
+        [
+          "Rzemieślnik",
+          "Wytwarzał potrzebne przedmioty, na przykład naczynia lub narzędzia."
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Dlaczego Egipt nazywano darem Nilu?",
+          "answer": "Rzeka dostarczała wodę i pozostawiała żyzny muł.",
+          "distractors": [
+            "Rzeka oddzielała wszystkie osady od ziem uprawnych.",
+            "Rzeka przenosiła wodę morską na pustynię, użyźniając pola solą.",
+            "Rzeka zastępowała kanały, bo każdy teren w Egipcie był równie wilgotny."
+          ]
+        },
+        {
+          "prompt": "Gdzie leżał Dolny Egipt?",
+          "answer": "Na północy, w okolicach ujścia Nilu.",
+          "distractors": [
+            "Na południu, w górę biegu Nilu.",
+            "Na zachód od oaz, daleko od Nilu.",
+            "Nad Eufratem, za wschodnią granicą kraju."
+          ]
+        },
+        {
+          "prompt": "Kto prowadził zapisy i pomagał zarządzać państwem?",
+          "answer": "Urzędnicy.",
+          "distractors": [
+            "Kupcy.",
+            "Rzemieślnicy.",
+            "Żołnierze."
+          ]
+        },
+        {
+          "prompt": "Która grupa przede wszystkim zajmowała się uprawą pól?",
+          "answer": "Chłopi.",
+          "distractors": [
+            "Kapłani.",
+            "Urzędnicy.",
+            "Rzemieślnicy."
+          ]
+        },
+        {
+          "prompt": "Które zdanie opisuje władzę faraona?",
+          "answer": "Łączył władzę nad państwem z ważną rolą religijną.",
+          "distractors": [
+            "Dowodził wojskiem, a prawa ustanawiali kupcy.",
+            "Zarządzał wyłącznie pracami na polach wokół stolicy.",
+            "Sprawował obrzędy, ale nie kierował państwem."
+          ]
+        },
+        {
+          "prompt": "Co pomagało uprawiać ziemię położoną dalej od głównego koryta Nilu?",
+          "answer": "Kanały doprowadzające wodę na pola.",
+          "distractors": [
+            "Przenoszenie pól na pustynię poza zasięg wylewów.",
+            "Zatrzymywanie wody wyłącznie w korycie rzeki.",
+            "Polewanie pól wodą pobraną z morza."
+          ]
+        }
+      ],
+      "conceptPhotos": {
+        "Nil": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Nile_River_Basin_Map.png/500px-Nile_River_Basin_Map.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Nile_River_Basin_Map.png",
+            "author": "Noleander",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Mapa dorzecza Nilu i przebiegu rzeki przez Afrykę.",
+            "caption": "Mapa dorzecza Nilu i przebiegu rzeki przez Afrykę."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ancient_Egypt_map-en.svg/500px-Ancient_Egypt_map-en.svg.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_map-en.svg",
+            "author": "Jeff Dahl",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Mapa Nilu i najważniejszych miejsc starożytnego Egiptu.",
+            "caption": "Mapa Nilu i najważniejszych miejsc starożytnego Egiptu."
+          }
+        ],
+        "Delta Nilu": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lower_Egypt-en.png/500px-Lower_Egypt-en.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Lower_Egypt-en.png",
+            "author": "Ancient_Egypt_map-en.svg : Jeff Dahl derivative work: MinisterForBadTimes ( talk )",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "alt": "Mapa Dolnego Egiptu z deltą Nilu.",
+            "caption": "Mapa Dolnego Egiptu z deltą Nilu."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg/500px-Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Satellite_picture_of_the_Nile_Delta,_Egypt.jpg",
+            "author": "National Aeronautics and Space Administration (NASA)",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Zdjęcie satelitarne delty Nilu przy Morzu Śródziemnym.",
+            "caption": "Zdjęcie satelitarne delty Nilu przy Morzu Śródziemnym."
+          }
+        ],
+        "Dolny Egipt": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lower_Egypt-en.png/500px-Lower_Egypt-en.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Lower_Egypt-en.png",
+            "author": "Ancient_Egypt_map-en.svg : Jeff Dahl derivative work: MinisterForBadTimes ( talk )",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "alt": "Mapa północnej części starożytnego Egiptu – Dolnego Egiptu.",
+            "caption": "Mapa północnej części starożytnego Egiptu – Dolnego Egiptu."
+          }
+        ],
+        "Górny Egipt": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ancient_Egypt_map-en.svg/500px-Ancient_Egypt_map-en.svg.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_map-en.svg",
+            "author": "Jeff Dahl",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Mapa starożytnego Egiptu. Górny Egipt leży na południe od delty Nilu.",
+            "caption": "Mapa starożytnego Egiptu. Górny Egipt leży na południe od delty Nilu."
+          }
+        ],
+        "Faraon": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Statue_of_Tutankhamun_at_Karnak_%282504854169%29.jpg/500px-Statue_of_Tutankhamun_at_Karnak_%282504854169%29.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Tutankhamun_at_Karnak_(2504854169).jpg",
+            "author": "eviljohnius",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Tutenchamon, jeden z faraonów starożytnego Egiptu.",
+            "caption": "Tutenchamon, jeden z faraonów starożytnego Egiptu."
+          }
+        ],
+        "Urzędnik": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_seated_scribe.jpg/500px-The_seated_scribe.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_seated_scribe.jpg",
+            "author": "Unknown artist Unknown artist",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "alt": "Posąg siedzącego skryby ze Starego Państwa, przykład przedstawienia osoby zajmującej się pisaniem.",
+            "caption": "Posąg siedzącego skryby ze Starego Państwa, przykład przedstawienia osoby zajmującej się pisaniem."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_so-called_%27Turin_Taxation_Papyrus%27%2C_papyurs_-_Museo_Egizio_%28Turin%29_C_2006_C_1961_p01.jpg/500px-The_so-called_%27Turin_Taxation_Papyrus%27%2C_papyurs_-_Museo_Egizio_%28Turin%29_C_2006_C_1961_p01.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_so-called_%27Turin_Taxation_Papyrus%27,_papyurs_-_Museo_Egizio_(Turin)_C_2006_C_1961_p01.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Staroegipski papirus z zapisami dotyczącymi podatków.",
+            "caption": "Staroegipski papirus z zapisami dotyczącymi podatków."
+          }
+        ],
+        "Rzemieślnik": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Jar_MET_02.4.33_EGDP012056.jpg/500px-Jar_MET_02.4.33_EGDP012056.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Jar_MET_02.4.33_EGDP012056.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Staroegipskie naczynie gliniane, przykład wyrobu garncarskiego.",
+            "caption": "Staroegipskie naczynie gliniane, przykład wyrobu garncarskiego."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chisel_MET_25.3.128.jpg/500px-Chisel_MET_25.3.128.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Chisel_MET_25.3.128.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Dłuto ze starożytnego Egiptu, przykład dawnego narzędzia.",
+            "caption": "Dłuto ze starożytnego Egiptu, przykład dawnego narzędzia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "unit": "Z najdawniejszych dziejów",
+      "title": "Osiągnięcia starożytnych Egipcjan",
+      "pages": "74–77",
+      "note": "Egipcjanie stosowali hieroglify, rozwijali medycynę i posługiwali się kalendarzem liczącym 365 dni. Czcili wielu bogów, między innymi Ra, Izydę i Ozyrysa. Wiara w życie po śmierci miała wpływ na zwyczaj mumifikowania zmarłych. Piramidy w Gizie były grobowcami władców. Budowniczowie przycinali bloki na placu i wciągali je po rampach według modelu pokazanego w podręczniku.",
+      "cards": [
+        [
+          "Hieroglify",
+          "Znaki pisma używanego w starożytnym Egipcie."
+        ],
+        [
+          "Politeizm",
+          "Wiara w wielu bogów."
+        ],
+        [
+          "Ra",
+          "Egipski bóg słońca."
+        ],
+        [
+          "Izyda",
+          "Bogini kojarzona m.in. z opieką nad rodziną, magią i leczeniem."
+        ],
+        [
+          "Ozyrys",
+          "Bóg związany ze światem zmarłych i ich sądem."
+        ],
+        [
+          "Mumifikacja",
+          "Zabezpieczanie ciała zmarłego przed rozkładem."
+        ],
+        [
+          "Piramidy w Gizie",
+          "Grobowce Cheopsa, Chefrena i Mykerinosa."
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Co oznacza, że religia Egipcjan była politeistyczna?",
+          "answer": "Czczono wielu bogów.",
+          "distractors": [
+            "Czczono jednego boga, który miał wiele imion.",
+            "Czczono faraona jako jedyne bóstwo.",
+            "Obrzędy dotyczyły wyłącznie przodków bez kultu bogów."
+          ]
+        },
+        {
+          "prompt": "Z którym bóstwem podręcznik łączy sąd nad zmarłymi?",
+          "answer": "Z Ozyrysem.",
+          "distractors": [
+            "Z Ra.",
+            "Z Izydą.",
+            "Z Horusem."
+          ]
+        },
+        {
+          "prompt": "Po co mumifikowano ciało?",
+          "answer": "Aby je zachować w związku z wiarą w życie po śmierci.",
+          "distractors": [
+            "Aby przygotować je do spalenia według rytuału.",
+            "Aby oddzielić je od wyposażenia grobu przed pogrzebem morskim.",
+            "Aby wykonać z niego formę do odlania posągu."
+          ]
+        },
+        {
+          "prompt": "Do czego służyły trzy największe piramidy w Gizie?",
+          "answer": "Do pochówku władców.",
+          "distractors": [
+            "Do przechowywania zboża.",
+            "Do obrony przeprawy przez Nil.",
+            "Do zarządzania handlem."
+          ]
+        },
+        {
+          "prompt": "Jak według podręcznikowego modelu przemieszczano bloki na coraz wyższe poziomy piramidy?",
+          "answer": "Wciągano je po rampach na saniach.",
+          "distractors": [
+            "Wynoszono je po gotowych korytarzach wewnątrz piramidy.",
+            "Pchano je w górę po stopniach gotowej piramidy.",
+            "Wwożono je na szczyt wozami na drewnianych kołach."
+          ]
+        },
+        {
+          "prompt": "Które osiągnięcie egipskie pomagało porządkować upływ roku?",
+          "answer": "Kalendarz liczący 365 dni.",
+          "distractors": [
+            "Alfabet liczący 22 znaki.",
+            "Podział godziny na 60 minut.",
+            "Kodeks Hammurabiego."
+          ]
+        }
+      ],
+      "conceptPhotos": {
+        "Hieroglify": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Egyptian_Hieroglyphs.jpg/330px-Egyptian_Hieroglyphs.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Egyptian_Hieroglyphs.jpg",
+            "author": "Sandy Gamal",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Staroegipskie hieroglify zachowane na kolumnach świątyni w Karnaku.",
+            "caption": "Staroegipskie hieroglify zachowane na kolumnach świątyni w Karnaku."
+          }
+        ],
+        "Politeizm": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Re-Horakhty_Stela.jpg/500px-Re-Horakhty_Stela.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Re-Horakhty_Stela.jpg",
+            "author": "Photograph by Oriental Institute, the University of Chicago; painter unknown",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Staroegipska stela przedstawiająca Re-Horachte, postać egipskiego boga słońca.",
+            "caption": "Staroegipska stela przedstawiająca Re-Horachte, postać egipskiego boga słońca."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Statuette_of_Isis_MET_66.99.121.jpg/500px-Statuette_of_Isis_MET_66.99.121.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Isis_MET_66.99.121.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna egipska figurka Izydy.",
+            "caption": "Starożytna egipska figurka Izydy."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Statuette_of_Osiris_MET_61.45.jpg/500px-Statuette_of_Osiris_MET_61.45.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Osiris_MET_61.45.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna egipska figurka Ozyrysa.",
+            "caption": "Starożytna egipska figurka Ozyrysa."
+          }
+        ],
+        "Ra": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Re-Horakhty_Stela.jpg/500px-Re-Horakhty_Stela.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Re-Horakhty_Stela.jpg",
+            "author": "Photograph by Oriental Institute, the University of Chicago; painter unknown",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Staroegipska stela przedstawiająca Re-Horachte, postać egipskiego boga słońca.",
+            "caption": "Staroegipska stela przedstawiająca Re-Horachte, postać egipskiego boga słońca."
+          }
+        ],
+        "Izyda": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Statuette_of_Isis_MET_66.99.121.jpg/500px-Statuette_of_Isis_MET_66.99.121.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Isis_MET_66.99.121.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna egipska figurka Izydy.",
+            "caption": "Starożytna egipska figurka Izydy."
+          }
+        ],
+        "Ozyrys": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Statuette_of_Osiris_MET_61.45.jpg/500px-Statuette_of_Osiris_MET_61.45.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Osiris_MET_61.45.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna egipska figurka Ozyrysa.",
+            "caption": "Starożytna egipska figurka Ozyrysa."
+          }
+        ],
+        "Mumifikacja": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Anubis_attending_the_mummy_of_Sennedjem.jpg/500px-Anubis_attending_the_mummy_of_Sennedjem.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Anubis_attending_the_mummy_of_Sennedjem.jpg",
+            "author": "self",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Malowidło z grobowca Sennedżema przedstawiające Anubisa przy mumii.",
+            "caption": "Malowidło z grobowca Sennedżema przedstawiające Anubisa przy mumii."
+          }
+        ],
+        "Piramidy w Gizie": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg/500px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14793442184).jpg",
+            "author": "Jorge Láscar from Melbourne, Australia",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Piramida Cheopsa widziana z zewnątrz. Porównaj to zdjęcie z przekrojem.",
+            "caption": "Piramida Cheopsa widziana z zewnątrz. Porównaj to zdjęcie z przekrojem."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Great_Pyramid_S-N_Diagram.svg/500px-Great_Pyramid_S-N_Diagram.svg.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_S-N_Diagram.svg",
+            "author": "Flanker",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "alt": "Współczesny schemat przekroju starożytnej piramidy Cheopsa. Numery oznaczają m.in. wejścia, korytarze i komory.",
+            "caption": "Współczesny schemat przekroju starożytnej piramidy Cheopsa. Numery oznaczają m.in. wejścia, korytarze i komory."
+          }
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "unit": "Z najdawniejszych dziejów",
+      "title": "Tajemnice Doliny Królów",
+      "pages": "78–79",
+      "note": "Dolina Królów leży na zachodnim brzegu Nilu niedaleko Luksoru. Wykute w skale grobowce miały być trudne do odnalezienia. W 1922 roku Howard Carter odkrył grobowiec Tutenchamona. Przedmioty z grobu, w tym złota maska i wyposażenie codzienne, pomagają badaczom poznawać życie i obrzędy w starożytnym Egipcie.",
+      "cards": [
+        [
+          "Dolina Królów",
+          "Miejsce pochówku wielu władców Egiptu niedaleko Luksoru."
+        ],
+        [
+          "Tutenchamon",
+          "Młody faraon, którego grobowiec odkryto w 1922 roku."
+        ],
+        [
+          "Howard Carter",
+          "Brytyjski archeolog, który odnalazł grobowiec Tutenchamona."
+        ],
+        [
+          "Sarkofag",
+          "Trumna lub osłona trumny używana podczas pochówku."
+        ],
+        [
+          "Wyposażenie grobu",
+          "Przedmioty złożone ze zmarłym. Dla archeologów są świadectwem przeszłości."
+        ],
+        [
+          "Złota maska",
+          "Jeden z najsłynniejszych przedmiotów odkrytych w grobowcu Tutenchamona."
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Dlaczego grobowce w Dolinie Królów wykuwano w skale?",
+          "answer": "Miały być ukryte i trudniejsze do obrabowania.",
+          "distractors": [
+            "Miały wyznaczać drogę kupcom płynącym Nilem.",
+            "Miały podtrzymywać rampy do budowy piramid w Gizie.",
+            "Miały służyć jako ogólnodostępne świątynie na szlaku."
+          ]
+        },
+        {
+          "prompt": "Kogo pochowano w grobie odkrytym przez Howarda Cartera w 1922 roku?",
+          "answer": "Tutenchamona.",
+          "distractors": [
+            "Cheopsa.",
+            "Chefrena.",
+            "Mykerinosa."
+          ]
+        },
+        {
+          "prompt": "Co można badać na podstawie przedmiotów znalezionych w grobie?",
+          "answer": "Z jakich materiałów je wykonano i jakich rzeczy używano.",
+          "distractors": [
+            "Dokładny przebieg każdej bitwy z czasów faraona.",
+            "Nazwiska wszystkich osób, które odwiedzały grób w starożytności.",
+            "Dokładny wygląd wszystkich ludzi żyjących w tamtych czasach."
+          ]
+        },
+        {
+          "prompt": "Który przedmiot z grobowca stał się szczególnie znanym symbolem Tutenchamona?",
+          "answer": "Złota maska.",
+          "distractors": [
+            "Insygnia Hammurabiego.",
+            "Popiersie Nefertiti.",
+            "Wielki Sfinks."
+          ]
+        },
+        {
+          "prompt": "Co najtrafniej opisuje opowieść o klątwie faraona?",
+          "answer": "Legenda związana z odkryciem grobowca.",
+          "distractors": [
+            "Treść Kodeksu Hammurabiego odnaleziona w Egipcie.",
+            "Relacja faraona zapisana na jego masce.",
+            "Udokumentowana przyczyna wszystkich zgonów uczestników wyprawy."
+          ]
+        }
+      ],
+      "conceptPhotos": {
+        "Dolina Królów": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Map_of_the_Valley_of_the_Kings.jpeg/500px-Map_of_the_Valley_of_the_Kings.jpeg",
+            "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Valley_of_the_Kings.jpeg",
+            "author": "No machine-readable author provided. Aoineko assumed (based on copyright claims).",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Mapa Doliny Królów z położeniem wybranych grobowców.",
+            "caption": "Mapa Doliny Królów z położeniem wybranych grobowców."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg/330px-The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg",
+            "author": "Photo by: Yassmin Anwar / تصوير: ياسمين أنور",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Grobowiec Tutenchamona w Dolinie Królów.",
+            "caption": "Grobowiec Tutenchamona w Dolinie Królów."
+          }
+        ],
+        "Tutenchamon": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Statue_of_Tutankhamun_at_Karnak_%282504854169%29.jpg/500px-Statue_of_Tutankhamun_at_Karnak_%282504854169%29.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Tutankhamun_at_Karnak_(2504854169).jpg",
+            "author": "eviljohnius",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Starożytny posąg identyfikowany jako przedstawienie Tutenchamona w Karnaku.",
+            "caption": "Starożytny posąg identyfikowany jako przedstawienie Tutenchamona w Karnaku."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/500px-Golden_mask_of_Tutankhamun.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+            "author": "Thomas Clouet",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo.",
+            "caption": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo."
+          }
+        ],
+        "Howard Carter": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Howard_Carter.jpg/330px-Portrait_of_Howard_Carter.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Howard_Carter.jpg",
+            "author": "William Carter (1863 - 1939)",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Portret archeologa Howarda Cartera z 1924 r.",
+            "caption": "Portret Howarda Cartera z 1924 r. Dwa lata wcześniej archeolog odkrył grobowiec Tutenchamona w Dolinie Królów."
+          }
+        ],
+        "Sarkofag": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Harrogate_Sarcophagus_from_Thebes_-_empty_base_from_the_side_-_HARGM11045.JPG/500px-Harrogate_Sarcophagus_from_Thebes_-_empty_base_from_the_side_-_HARGM11045.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:Harrogate_Sarcophagus_from_Thebes_-_empty_base_from_the_side_-_HARGM11045.JPG",
+            "author": "Staff or representatives of Harrogate Museums and Arts service",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Staroegipski sarkofag z Teb.",
+            "caption": "Staroegipski sarkofag z Teb."
+          }
+        ],
+        "Wyposażenie grobu": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/500px-Golden_mask_of_Tutankhamun.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+            "author": "Thomas Clouet",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo.",
+            "caption": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chariot_of_Tutankhamun.jpg/500px-Chariot_of_Tutankhamun.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Chariot_of_Tutankhamun.jpg",
+            "author": "Heidi Kontkanen",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "alt": "Rydwan z wyposażenia grobowca Tutenchamona.",
+            "caption": "Rydwan z wyposażenia grobowca Tutenchamona."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Map_of_the_Tomb_of_Tutankhamun.svg/500px-Map_of_the_Tomb_of_Tutankhamun.svg.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Tomb_of_Tutankhamun.svg",
+            "author": "MesserWoland",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "alt": "Plan grobowca Tutenchamona z komorą grobową, przedsionkiem i skarbcem.",
+            "caption": "Plan grobowca Tutenchamona z komorą grobową, przedsionkiem i skarbcem."
+          }
+        ],
+        "Złota maska": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/500px-Golden_mask_of_Tutankhamun.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+            "author": "Thomas Clouet",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo.",
+            "caption": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "unit": "Z najdawniejszych dziejów",
+      "title": "Od hieroglifów do alfabetu",
+      "pages": "80–83",
+      "note": "Pierwsze zapisy sumeryjskie pojawiły się około 3400 lat p.n.e. Początkowo obrazki oznaczały na przykład przedmioty lub towary. W Mezopotamii rozwinęło się pismo klinowe, którego znaki odciskano w glinie. Egipskie hieroglify mogły oznaczać słowa lub dźwięki. Alfabet fenicki zapisywał spółgłoski. Grecy wprowadzili znaki samogłosek, a alfabet łaciński stał się podstawą zapisu polszczyzny.",
+      "cards": [
+        [
+          "Piktogram",
+          "Prosty obrazek oznaczający rzecz lub pojęcie."
+        ],
+        [
+          "Pismo klinowe",
+          "Pismo złożone ze znaków przypominających kliny, często odciskanych w glinie."
+        ],
+        [
+          "Alfabet fenicki",
+          "Zestaw 22 znaków oznaczających spółgłoski."
+        ],
+        [
+          "Alfabet grecki",
+          "Alfabet rozwinięty z fenickiego, z osobnymi znakami samogłosek."
+        ],
+        [
+          "Alfabet łaciński",
+          "Alfabet używany dziś m.in. do zapisu języka polskiego."
+        ],
+        [
+          "Zastosowania pisma",
+          "Utrwalanie prawa, przekazywanie wiadomości i prowadzenie zapisów handlowych."
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Jak działał prosty piktogram w najstarszych zapisach?",
+          "answer": "Obrazek przedstawiał rzecz lub pojęcie.",
+          "distractors": [
+            "Każdy obrazek oznaczał wyłącznie pojedynczą samogłoskę.",
+            "Każdy obrazek oznaczał zawsze jedno całe zdanie.",
+            "Obrazek był podpisem złożonym wyłącznie ze spółgłosek."
+          ]
+        },
+        {
+          "prompt": "Jak wykonywano znaki klinowe na glinianych tabliczkach?",
+          "answer": "Odciskano je końcówką rysika w miękkiej glinie.",
+          "distractors": [
+            "Malowano je pędzlem na gotowej tabliczce.",
+            "Wiązano węzły na sznurku i zaznaczano je na tabliczce.",
+            "Naklejano oddzielnie przygotowane obrazki."
+          ]
+        },
+        {
+          "prompt": "Co oznaczały znaki alfabetu fenickiego?",
+          "answer": "Spółgłoski.",
+          "distractors": [
+            "Wyłącznie samogłoski.",
+            "Wyłącznie liczby.",
+            "Wyłącznie pełne słowa."
+          ]
+        },
+        {
+          "prompt": "Jaką zmianę wprowadzili Grecy, przyjmując alfabet fenicki?",
+          "answer": "Dodali znaki samogłosek.",
+          "distractors": [
+            "Zastąpili litery znakami klinowymi.",
+            "Przestali zapisywać spółgłoski.",
+            "Przypisali każdej literze całe słowo handlowe."
+          ]
+        },
+        {
+          "prompt": "Do czego przydawało się kupcom pismo?",
+          "answer": "Do zapisywania towarów i zawartych umów.",
+          "distractors": [
+            "Do odmierzania odległości bez żadnych innych narzędzi.",
+            "Do zastępowania miar używanych przy ważeniu towaru.",
+            "Do rozpoznawania składu towaru bez przeglądania zapisu."
+          ]
+        },
+        {
+          "prompt": "Który alfabet jest podstawą zapisu języka polskiego?",
+          "answer": "Łaciński.",
+          "distractors": [
+            "Grecki.",
+            "Fenicki.",
+            "Cyrylica."
+          ]
+        }
+      ],
+      "conceptPhotos": {
+        "Piktogram": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Hi%C3%A9roglyphe_%C3%A9gyptien_N5.jpg/500px-Hi%C3%A9roglyphe_%C3%A9gyptien_N5.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Hi%C3%A9roglyphe_%C3%A9gyptien_N5.jpg",
+            "author": "Wionvard",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Staroegipski hieroglif tarczy słonecznej. Wartość znaku zależała od kontekstu.",
+            "caption": "Staroegipski hieroglif tarczy słonecznej. Wartość znaku zależała od kontekstu."
+          }
+        ],
+        "Pismo klinowe": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cuneiform_Writing_on_Clay_Tablet.jpg/500px-Cuneiform_Writing_on_Clay_Tablet.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_Writing_on_Clay_Tablet.jpg",
+            "author": "Gary Todd",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Zbliżenie znaków klinowych na glinianej tabliczce.",
+            "caption": "Zbliżenie znaków klinowych na glinianej tabliczce."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg/500px-Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Gliniana tabliczka z zapisem dotyczącym wydawania jęczmienia i płaskurki, schyłek IV tysiąclecia p.n.e.",
+            "caption": "Gliniana tabliczka z zapisem dotyczącym wydawania jęczmienia i płaskurki, schyłek IV tysiąclecia p.n.e."
+          }
+        ],
+        "Alfabet fenicki": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Epitaphe_ligne_6.png/500px-Epitaphe_ligne_6.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Epitaphe_ligne_6.png",
+            "author": "Abdnr",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Fragment napisu fenickiego z sarkofagu Ahirama.",
+            "caption": "Fragment napisu fenickiego z sarkofagu Ahirama."
+          }
+        ],
+        "Alfabet grecki": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dipylon_Inscription.JPG/500px-Dipylon_Inscription.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:Dipylon_Inscription.JPG",
+            "author": "Durutomo",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Inskrypcja dipylońska, archaiczny grecki napis na naczyniu.",
+            "caption": "Inskrypcja dipylońska, archaiczny grecki napis na naczyniu."
+          }
+        ],
+        "Alfabet łaciński": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Latin_inscription_on_the_Theatre_of_Leptis_Magna_Libya.jpg/500px-Latin_inscription_on_the_Theatre_of_Leptis_Magna_Libya.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Latin_inscription_on_the_Theatre_of_Leptis_Magna_Libya.jpg",
+            "author": "Mrewa ab",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Łaciński napis wyryty w kamieniu w starożytnym teatrze rzymskim.",
+            "caption": "Łaciński napis wyryty w kamieniu w starożytnym teatrze rzymskim."
+          }
+        ],
+        "Zastosowania pisma": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg/500px-Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Gliniana tabliczka z zapisem dotyczącym wydawania jęczmienia i płaskurki, schyłek IV tysiąclecia p.n.e.",
+            "caption": "Gliniana tabliczka z zapisem dotyczącym wydawania jęczmienia i płaskurki, schyłek IV tysiąclecia p.n.e."
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/500px-Code_of_Hammurabi_Louvre_Museum.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg",
+            "author": "Gil Dbd",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw.",
+            "caption": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw."
+          }
+        ]
+      }
+    }
+  ],
+  "classification": [
+    {
+      "title": "Kto co wymyślił?",
+      "topicIds": [
+        "0"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "60–61"
+      },
+      "categories": [
+        "Australopitek",
+        "Człowiek zręczny (Homo habilis)",
+        "Człowiek wyprostowany (Homo erectus)",
+        "Człowiek rozumny (Homo sapiens)"
+      ],
+      "instruction": "Przypisz każdą umiejętność lub przedmiot do grupy, z którą łączy ją schemat przodków człowieka na stronach 60–61 podręcznika.",
+      "items": [
+        {
+          "name": "Korzystanie z gałęzi znalezionych w otoczeniu",
+          "icon": "🪵",
+          "category": "Australopitek",
+          "explanation": "Na ilustracji gałęzie wykorzystuje australopitek."
+        },
+        {
+          "name": "Używanie znalezionych kamieni pokazane bez ich obróbki",
+          "icon": "🪨",
+          "category": "Australopitek",
+          "explanation": "Australopitek korzysta z kamieni. Przy człowieku zręcznym ilustracja pokazuje już wyrabianie narzędzi."
+        },
+        {
+          "name": "Wytwarzanie prostych narzędzi kamiennych",
+          "icon": "🛠️",
+          "category": "Człowiek zręczny (Homo habilis)",
+          "explanation": "Podręcznik przypisuje tę umiejętność człowiekowi zręcznemu.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oldowan_toolkit.jpg/500px-Oldowan_toolkit.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg",
+            "author": "Suyash Dwivedi",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Przykłady prehistorycznych narzędzi kamiennych kultury olduwajskiej. Sam kształt narzędzia nie wskazuje pewnie jego twórcy.",
+            "caption": "Przykłady prehistorycznych narzędzi kamiennych kultury olduwajskiej. Sam kształt narzędzia nie wskazuje pewnie jego twórcy."
+          }
+        },
+        {
+          "name": "Używanie ognia",
+          "icon": "🔥",
+          "category": "Człowiek wyprostowany (Homo erectus)",
+          "explanation": "Podręcznik wiąże używanie ognia z człowiekiem wyprostowanym. Z ognia korzystali również późniejsi ludzie.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Reconstructed_Hearth.JPG/500px-Reconstructed_Hearth.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:Reconstructed_Hearth.JPG",
+            "author": "Kvaestad",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Współczesna rekonstrukcja paleniska w neolitycznej osadzie Aşıklı Höyük. Pokazuje zastosowanie ognia w późniejszej prehistorii.",
+            "caption": "Współczesna rekonstrukcja paleniska w neolitycznej osadzie Aşıklı Höyük. Pokazuje zastosowanie ognia w późniejszej prehistorii."
+          }
+        },
+        {
+          "name": "Używanie oszczepu",
+          "category": "Człowiek wyprostowany (Homo erectus)",
+          "explanation": "Podręcznik pokazuje człowieka wyprostowanego z oszczepem. To długa, zaostrzona broń trzymana w ręku.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sch%C3%B6ningen_wooden_artifacts_Lower_Palaeolithic.jpg/500px-Sch%C3%B6ningen_wooden_artifacts_Lower_Palaeolithic.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6ningen_wooden_artifacts_Lower_Palaeolithic.jpg",
+            "author": "Matthias Vogel",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "alt": "Prehistoryczne drewniane narzędzia i broń z Schöningen. Zabytki ilustrują technologię; nie identyfikują twórcy jako Homo erectus.",
+            "caption": "Prehistoryczne drewniane narzędzia i broń z Schöningen. Zabytki ilustrują technologię; nie identyfikują twórcy jako Homo erectus."
+          }
+        },
+        {
+          "name": "Używanie łuku",
+          "icon": "🏹",
+          "category": "Człowiek rozumny (Homo sapiens)",
+          "explanation": "Podręcznik przedstawia człowieka rozumnego z łukiem.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Holmegaard1.JPG/500px-Holmegaard1.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:Holmegaard1.JPG",
+            "author": "MartinFields",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "alt": "Współczesny przykład łuku typu Holmegaard, wzorowany na znaleziskach z mezolitu.",
+            "caption": "Współczesny przykład łuku typu Holmegaard, wzorowany na znaleziskach z mezolitu."
+          }
+        },
+        {
+          "name": "Zakładanie stałych osad rolniczych",
+          "icon": "🏠",
+          "category": "Człowiek rozumny (Homo sapiens)",
+          "explanation": "Znacznie później część ludzi z naszego gatunku zaczęła mieszkać w stałych osadach.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg/500px-Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "author": "Radosław Botev",
+            "license": "CC BY 3.0 pl",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+            "alt": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze.",
+            "caption": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze."
+          }
+        },
+        {
+          "name": "Wytwarzanie żelaznych narzędzi",
+          "icon": "⚒️",
+          "category": "Człowiek rozumny (Homo sapiens)",
+          "explanation": "Narzędzia żelazne należą do znacznie późniejszych dziejów człowieka rozumnego.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sickle_or_pruning_tool_MET_ME61_100_68.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Sickle_or_pruning_tool_MET_ME61_100_68.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytne narzędzie żelazne interpretowane jako sierp lub narzędzie do przycinania.",
+            "caption": "Starożytne narzędzie żelazne interpretowane jako sierp lub narzędzie do przycinania."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wędrówka czy stała osada?",
+      "topicIds": [
+        "0"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "62–65"
+      },
+      "categories": [
+        "Tryb koczowniczy",
+        "Tryb osiadły"
+      ],
+      "items": [
+        {
+          "name": "Obóz przenoszony za stadami",
+          "category": "Tryb koczowniczy",
+          "icon": "⛺",
+          "explanation": "Wędrówki pozwalały szukać nowych miejsc polowań.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Paleolithic_tent.jpg/500px-Paleolithic_tent.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Paleolithic_tent.jpg",
+            "author": "Michal Maňas",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "alt": "Współczesna rekonstrukcja przenośnego schronienia z paleolitu.",
+            "caption": "Współczesna rekonstrukcja przenośnego schronienia z paleolitu."
+          }
+        },
+        {
+          "name": "Zbieranie owoców z dziko rosnących roślin jako główne zajęcie",
+          "category": "Tryb koczowniczy",
+          "icon": "🫐",
+          "explanation": "Zbieractwo należało do głównych sposobów zdobywania pokarmu w grupach koczowniczych."
+        },
+        {
+          "name": "Tymczasowe schronienie podczas wędrówki",
+          "category": "Tryb koczowniczy",
+          "icon": "🪨",
+          "explanation": "Grupa zatrzymywała się na pewien czas i ruszała dalej.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Abri_Pataud.jpg/500px-Abri_Pataud.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Abri_Pataud.jpg",
+            "author": "Didier Descouens",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Abri Pataud we Francji, stanowisko z okresu górnego paleolitu.",
+            "caption": "Abri Pataud we Francji, stanowisko z okresu górnego paleolitu."
+          }
+        },
+        {
+          "name": "Ziemianka przy polu",
+          "category": "Tryb osiadły",
+          "icon": "🏠",
+          "explanation": "Stała zabudowa pozwalała mieszkać blisko upraw.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Neolithic_hut_reconstruction.jpg/500px-Neolithic_hut_reconstruction.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Neolithic_hut_reconstruction.jpg",
+            "author": "Boksi",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "alt": "Współczesna rekonstrukcja neolitycznego domu. Zdjęcie nie pokazuje jego związku z polem.",
+            "caption": "Współczesna rekonstrukcja neolitycznego domu. Zdjęcie nie pokazuje jego związku z polem."
+          }
+        },
+        {
+          "name": "Pilnowanie zasiewów aż do żniw",
+          "category": "Tryb osiadły",
+          "icon": "🌾",
+          "explanation": "Pole wymagało pozostania w pobliżu przez sezon."
+        },
+        {
+          "name": "Stała wieś rolnicza",
+          "category": "Tryb osiadły",
+          "icon": "🏘️",
+          "explanation": "Mieszkańcy żyli na stałe w jednym miejscu.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg/500px-Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+            "author": "Radosław Botev",
+            "license": "CC BY 3.0 pl",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+            "alt": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze.",
+            "caption": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sumerowie czy Babilończycy?",
+      "topicIds": [
+        "1"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "66–69"
+      },
+      "categories": [
+        "Sumerowie",
+        "Babilończycy"
+      ],
+      "items": [
+        {
+          "name": "Założenie miasta-państwa Ur",
+          "category": "Sumerowie",
+          "icon": "🏙️",
+          "explanation": "Ur było miastem sumeryjskim.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ziggurat_of_Ur_Iraq.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Iraq.jpg",
+            "author": "Russell Petcoff",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Zikkurat w Ur, wzniesiony w starożytności. Dzisiejszy wygląd uwzględnia prace rekonstrukcyjne.",
+            "caption": "Zikkurat w Ur, wzniesiony w starożytności. Dzisiejszy wygląd uwzględnia prace rekonstrukcyjne."
+          }
+        },
+        {
+          "name": "Najstarsze pismo w Mezopotamii",
+          "category": "Sumerowie",
+          "icon": "📜",
+          "explanation": "Podręcznik przypisuje najstarsze zapisy Sumerom.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Proto_cuneiform_tablet_OIM_A02516.jpg/500px-Proto_cuneiform_tablet_OIM_A02516.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg",
+            "author": "Original: Daderot Derivative work : Zunkir",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Tabliczka z wczesnymi znakami pisma klinowego z końca IV tysiąclecia p.n.e.",
+            "caption": "Tabliczka z wczesnymi znakami pisma klinowego z końca IV tysiąclecia p.n.e."
+          }
+        },
+        {
+          "name": "Rozwinięcie systemu sześćdziesiętnego",
+          "category": "Sumerowie",
+          "icon": "🔢",
+          "explanation": "To jedno z osiągnięć Sumerów omawianych w lekcji.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sexagesimal-1b-sumeris.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Sexagesimal-1b-sumeris.jpg",
+            "author": "The original uploader was Griba2010 at Catalan Wikipedia .",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Współczesne zestawienie sumeryjskich znaków liczbowych.",
+            "caption": "Współczesne zestawienie sumeryjskich znaków liczbowych."
+          }
+        },
+        {
+          "name": "Kodeks Hammurabiego",
+          "category": "Babilończycy",
+          "icon": "⚖️",
+          "explanation": "Hammurabi rządził Babilonią.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/500px-Code_of_Hammurabi_Louvre_Museum.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg",
+            "author": "Gil Dbd",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw.",
+            "caption": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw."
+          }
+        },
+        {
+          "name": "Brama Isztar",
+          "category": "Babilończycy",
+          "icon": "🏛️",
+          "explanation": "Była jedną z bram Babilonu.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ishtar_gate_in_Pergamon_museum.jpg/330px-Ishtar_gate_in_Pergamon_museum.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Ishtar_gate_in_Pergamon_museum.jpg",
+            "author": "Avi1111 dr. avishai teicher",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Muzealna rekonstrukcja starożytnej bramy babilońskiej, z zachowanych cegieł.",
+            "caption": "Muzealna rekonstrukcja starożytnej bramy babilońskiej, z zachowanych cegieł."
+          }
+        },
+        {
+          "name": "Udoskonalenie kalendarza na podstawie obserwacji nieba",
+          "category": "Babilończycy",
+          "icon": "🌙",
+          "explanation": "Babilończycy rozwinęli wcześniejsze dokonania Sumerów.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/MulApin-BritishMuseum.jpg/500px-MulApin-BritishMuseum.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:MulApin-BritishMuseum.jpg",
+            "author": "British Museum",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Mezopotamska tabliczka z serii astronomicznej MUL.APIN. Pokazuje zapisy obserwacji nieba, które pomagały porządkować rok.",
+            "caption": "Mezopotamska tabliczka z serii astronomicznej MUL.APIN. Pokazuje zapisy obserwacji nieba, które pomagały porządkować rok."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Kto to robił w Egipcie?",
+      "topicIds": [
+        "2"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "72–73"
+      },
+      "categories": [
+        "Kapłani",
+        "Urzędnicy",
+        "Rzemieślnicy",
+        "Chłopi"
+      ],
+      "items": [
+        {
+          "name": "Prowadzenie obrzędów w świątyni",
+          "category": "Kapłani",
+          "icon": "🏛️",
+          "explanation": "Kapłani zajmowali się życiem religijnym.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Relief_scene_of_priests_and_attendants_performing_rites_and_bringing_offerings_to_Khety_MET_26.3.354x_EGDP010278.jpg/500px-Relief_scene_of_priests_and_attendants_performing_rites_and_bringing_offerings_to_Khety_MET_26.3.354x_EGDP010278.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Relief_scene_of_priests_and_attendants_performing_rites_and_bringing_offerings_to_Khety_MET_26.3.354x_EGDP010278.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Staroegipski relief przedstawiający kapłanów i osoby składające ofiary.",
+            "caption": "Staroegipski relief przedstawiający kapłanów i osoby składające ofiary."
+          }
+        },
+        {
+          "name": "Doradzanie władcy w sprawach obrzędów",
+          "category": "Kapłani",
+          "icon": "👑",
+          "explanation": "Kapłani byli ważnymi doradcami faraona."
+        },
+        {
+          "name": "Spisywanie należnych podatków",
+          "category": "Urzędnicy",
+          "icon": "📝",
+          "explanation": "Prowadzenie zapisów pomagało urzędnikom zarządzać państwem.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_so-called_%27Turin_Taxation_Papyrus%27%2C_papyurs_-_Museo_Egizio_%28Turin%29_C_2006_C_1961_p01.jpg/500px-The_so-called_%27Turin_Taxation_Papyrus%27%2C_papyurs_-_Museo_Egizio_%28Turin%29_C_2006_C_1961_p01.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_so-called_%27Turin_Taxation_Papyrus%27,_papyurs_-_Museo_Egizio_(Turin)_C_2006_C_1961_p01.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Staroegipski papirus z zapisami dotyczącymi podatków.",
+            "caption": "Staroegipski papirus z zapisami dotyczącymi podatków."
+          }
+        },
+        {
+          "name": "Prowadzenie rachunków dla władcy",
+          "category": "Urzędnicy",
+          "icon": "📜",
+          "explanation": "Urzędnicy wykorzystywali umiejętność pisania i liczenia.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_seated_scribe.jpg/500px-The_seated_scribe.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_seated_scribe.jpg",
+            "author": "Unknown artist Unknown artist",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "alt": "Posąg siedzącego skryby ze Starego Państwa, przykład przedstawienia osoby zajmującej się pisaniem.",
+            "caption": "Posąg siedzącego skryby ze Starego Państwa, przykład przedstawienia osoby zajmującej się pisaniem."
+          }
+        },
+        {
+          "name": "Wyrób glinianych naczyń",
+          "category": "Rzemieślnicy",
+          "icon": "🏺",
+          "explanation": "Garncarz był rzemieślnikiem.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Jar_MET_02.4.33_EGDP012056.jpg/500px-Jar_MET_02.4.33_EGDP012056.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Jar_MET_02.4.33_EGDP012056.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Staroegipskie naczynie gliniane, przykład wyrobu garncarskiego.",
+            "caption": "Staroegipskie naczynie gliniane, przykład wyrobu garncarskiego."
+          }
+        },
+        {
+          "name": "Wytwarzanie narzędzi",
+          "category": "Rzemieślnicy",
+          "icon": "🔨",
+          "explanation": "Rzemieślnicy wyrabiali przedmioty codziennego użytku.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chisel_MET_25.3.128.jpg/500px-Chisel_MET_25.3.128.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Chisel_MET_25.3.128.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Dłuto ze starożytnego Egiptu, przykład dawnego narzędzia.",
+            "caption": "Dłuto ze starożytnego Egiptu, przykład dawnego narzędzia."
+          }
+        },
+        {
+          "name": "Siew zbóż na polach",
+          "category": "Chłopi",
+          "icon": "🌾",
+          "explanation": "Najliczniejsza grupa mieszkańców zajmowała się uprawą.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sennedjem_and_Iineferti_in_the_Fields_of_Iaru_MET_DT11771.jpg/500px-Sennedjem_and_Iineferti_in_the_Fields_of_Iaru_MET_DT11771.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Sennedjem_and_Iineferti_in_the_Fields_of_Iaru_MET_DT11771.jpg",
+            "author": "Charles K. Wilkinson",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Współczesna kopia egipskiego malowidła nagrobnego z przedstawieniem pracy na polu.",
+            "caption": "Współczesna kopia egipskiego malowidła nagrobnego z przedstawieniem pracy na polu."
+          }
+        },
+        {
+          "name": "Zbieranie plonów na własne potrzeby i na podatek",
+          "category": "Chłopi",
+          "icon": "🧺",
+          "explanation": "Zbiór plonów był pracą rolników.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Harvest_Scenes%2C_Tomb_of_Menna_MET_DT207673.jpg/500px-Harvest_Scenes%2C_Tomb_of_Menna_MET_DT207673.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Harvest_Scenes,_Tomb_of_Menna_MET_DT207673.jpg",
+            "author": "Charles K. Wilkinson",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Żniwa w grobowcu Menny. Współczesna kopia malowidła z Nowego Państwa, nie ilustracja konkretnego wylewu opisanego przez Herodota.",
+            "caption": "Żniwa w grobowcu Menny. Współczesna kopia malowidła z Nowego Państwa, nie ilustracja konkretnego wylewu opisanego przez Herodota."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bogowie, pochówek i wynalazki",
+      "topicIds": [
+        "3"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "74–77"
+      },
+      "categories": [
+        "Bóstwa",
+        "Pochówek",
+        "Pismo i kalendarz"
+      ],
+      "items": [
+        {
+          "name": "Ra",
+          "category": "Bóstwa",
+          "icon": "☀️",
+          "explanation": "Ra był bogiem słońca.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Re-Horakhty_Stela.jpg/500px-Re-Horakhty_Stela.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Re-Horakhty_Stela.jpg",
+            "author": "Photograph by Oriental Institute, the University of Chicago; painter unknown",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Staroegipska stela przedstawiająca Re-Horachte, postać egipskiego boga słońca.",
+            "caption": "Staroegipska stela przedstawiająca Re-Horachte, postać egipskiego boga słońca."
+          }
+        },
+        {
+          "name": "Izyda",
+          "category": "Bóstwa",
+          "icon": "👑",
+          "explanation": "Izydę przedstawiano m.in. jako opiekunkę rodziny.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Statuette_of_Isis_MET_66.99.121.jpg/500px-Statuette_of_Isis_MET_66.99.121.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Isis_MET_66.99.121.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna egipska figurka Izydy.",
+            "caption": "Starożytna egipska figurka Izydy."
+          }
+        },
+        {
+          "name": "Ozyrys",
+          "category": "Bóstwa",
+          "icon": "⚖️",
+          "explanation": "Ozyrys był związany ze światem zmarłych.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Statuette_of_Osiris_MET_61.45.jpg/500px-Statuette_of_Osiris_MET_61.45.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Osiris_MET_61.45.jpg",
+            "author": "",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna egipska figurka Ozyrysa.",
+            "caption": "Starożytna egipska figurka Ozyrysa."
+          }
+        },
+        {
+          "name": "Mumifikacja",
+          "category": "Pochówek",
+          "icon": "🧵",
+          "explanation": "Zabezpieczała ciało zmarłego przed rozkładem.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Anubis_attending_the_mummy_of_Sennedjem.jpg/500px-Anubis_attending_the_mummy_of_Sennedjem.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Anubis_attending_the_mummy_of_Sennedjem.jpg",
+            "author": "self",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Malowidło z grobowca Sennedżema przedstawiające Anubisa przy mumii.",
+            "caption": "Malowidło z grobowca Sennedżema przedstawiające Anubisa przy mumii."
+          }
+        },
+        {
+          "name": "Piramida Cheopsa",
+          "category": "Pochówek",
+          "icon": "🔺",
+          "explanation": "Piramida była grobowcem.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg/500px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14793442184).jpg",
+            "author": "Jorge Láscar from Melbourne, Australia",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Piramida Cheopsa widziana z zewnątrz. Porównaj to zdjęcie z przekrojem.",
+            "caption": "Piramida Cheopsa widziana z zewnątrz. Porównaj to zdjęcie z przekrojem."
+          }
+        },
+        {
+          "name": "Sarkofag",
+          "category": "Pochówek",
+          "icon": "⚱️",
+          "explanation": "Umieszczano w nim mumię lub trumnę.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Harrogate_Sarcophagus_from_Thebes_-_empty_base_from_the_side_-_HARGM11045.JPG/500px-Harrogate_Sarcophagus_from_Thebes_-_empty_base_from_the_side_-_HARGM11045.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:Harrogate_Sarcophagus_from_Thebes_-_empty_base_from_the_side_-_HARGM11045.JPG",
+            "author": "Staff or representatives of Harrogate Museums and Arts service",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Staroegipski sarkofag z Teb.",
+            "caption": "Staroegipski sarkofag z Teb."
+          }
+        },
+        {
+          "name": "Hieroglify",
+          "category": "Pismo i kalendarz",
+          "icon": "📜",
+          "explanation": "Były znakami egipskiego pisma.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Egyptian_Hieroglyphs.jpg/330px-Egyptian_Hieroglyphs.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Egyptian_Hieroglyphs.jpg",
+            "author": "Sandy Gamal",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Staroegipskie hieroglify zachowane na kolumnach świątyni w Karnaku.",
+            "caption": "Staroegipskie hieroglify zachowane na kolumnach świątyni w Karnaku."
+          }
+        },
+        {
+          "name": "Rok podzielony na 12 miesięcy",
+          "category": "Pismo i kalendarz",
+          "icon": "📅",
+          "explanation": "Egipski rok kalendarzowy obejmował 365 dni.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg/500px-Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Astronomical_Ceiling,_Tomb_of_Senenmut_MET_DT207429.jpg",
+            "author": "Charles K. Wilkinson",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Współczesna kopia staroegipskiego malowidła astronomicznego z grobowca Senenmuta.",
+            "caption": "Współczesna kopia staroegipskiego malowidła astronomicznego z grobowca Senenmuta."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Odkrycie czy znalezisko?",
+      "topicIds": [
+        "4"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "78–79"
+      },
+      "categories": [
+        "Osoby",
+        "Miejsca",
+        "Przedmioty"
+      ],
+      "items": [
+        {
+          "name": "Howard Carter",
+          "category": "Osoby",
+          "icon": "🔎",
+          "explanation": "Archeolog odkrył grobowiec.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Howard_Carter.jpg/330px-Portrait_of_Howard_Carter.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Howard_Carter.jpg",
+            "author": "William Carter (1863 - 1939)",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Portret archeologa Howarda Cartera z 1924 r.",
+            "caption": "Portret Howarda Cartera z 1924 r. Dwa lata wcześniej archeolog odkrył grobowiec Tutenchamona w Dolinie Królów."
+          }
+        },
+        {
+          "name": "Tutenchamon",
+          "category": "Osoby",
+          "icon": "👑",
+          "explanation": "Faraon został pochowany w odkrytym grobie.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Statue_of_Tutankhamun_at_Karnak_%282504854169%29.jpg/500px-Statue_of_Tutankhamun_at_Karnak_%282504854169%29.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Tutankhamun_at_Karnak_(2504854169).jpg",
+            "author": "eviljohnius",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "alt": "Starożytny posąg identyfikowany jako przedstawienie Tutenchamona w Karnaku.",
+            "caption": "Starożytny posąg identyfikowany jako przedstawienie Tutenchamona w Karnaku."
+          }
+        },
+        {
+          "name": "Dolina Królów",
+          "category": "Miejsca",
+          "icon": "🏜️",
+          "explanation": "Znajdują się tam królewskie grobowce.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg/330px-The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg",
+            "author": "Photo by: Yassmin Anwar / تصوير: ياسمين أنور",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Grobowiec Tutenchamona w Dolinie Królów.",
+            "caption": "Grobowiec Tutenchamona w Dolinie Królów."
+          }
+        },
+        {
+          "name": "Wykuty w skale grobowiec",
+          "category": "Miejsca",
+          "icon": "🪨",
+          "explanation": "Grobowiec był miejscem pochówku.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg/500px-The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_Tutankhamun_-_Valley_of_the_Kings.jpg",
+            "author": "Photo by: Yassmin Anwar / تصوير: ياسمين أنور",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Grobowiec Tutenchamona w Dolinie Królów.",
+            "caption": "Grobowiec Tutenchamona w Dolinie Królów."
+          }
+        },
+        {
+          "name": "Złota maska",
+          "category": "Przedmioty",
+          "icon": "🎭",
+          "explanation": "To przedmiot znaleziony w grobowcu.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/500px-Golden_mask_of_Tutankhamun.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+            "author": "Thomas Clouet",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo.",
+            "caption": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo."
+          }
+        },
+        {
+          "name": "Pozłacany rydwan",
+          "category": "Przedmioty",
+          "icon": "🛞",
+          "explanation": "Rydwany należały do wyposażenia grobu.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chariot_of_Tutankhamun.jpg/500px-Chariot_of_Tutankhamun.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Chariot_of_Tutankhamun.jpg",
+            "author": "Heidi Kontkanen",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "alt": "Rydwan z wyposażenia grobowca Tutenchamona.",
+            "caption": "Rydwan z wyposażenia grobowca Tutenchamona."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Obrazek, kliny czy litery?",
+      "topicIds": [
+        "5"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "81–83"
+      },
+      "categories": [
+        "Pismo obrazkowe",
+        "Pismo klinowe",
+        "Pismo alfabetyczne"
+      ],
+      "items": [
+        {
+          "name": "Znak przedstawiający konkretny przedmiot, np. kosz",
+          "category": "Pismo obrazkowe",
+          "icon": "🧺",
+          "explanation": "Piktogram przedstawia rzecz lub pojęcie.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Proto_cuneiform_tablet_OIM_A02516.jpg/500px-Proto_cuneiform_tablet_OIM_A02516.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg",
+            "author": "Original: Daderot Derivative work : Zunkir",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Przykład wczesnych znaków pisma mezopotamskiego na glinie. Nie jest to wskazanie znaku kosza.",
+            "caption": "Przykład wczesnych znaków pisma mezopotamskiego na glinie. Nie jest to wskazanie znaku kosza."
+          }
+        },
+        {
+          "name": "Rysunek słońca użyty jako znak dnia",
+          "category": "Pismo obrazkowe",
+          "icon": "☀️",
+          "explanation": "Obrazek może oznaczać pojęcie związane z tym, co przedstawia.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Hi%C3%A9roglyphe_%C3%A9gyptien_N5.jpg/500px-Hi%C3%A9roglyphe_%C3%A9gyptien_N5.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Hi%C3%A9roglyphe_%C3%A9gyptien_N5.jpg",
+            "author": "Wionvard",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Staroegipski hieroglif tarczy słonecznej. Wartość znaku zależała od kontekstu.",
+            "caption": "Staroegipski hieroglif tarczy słonecznej. Wartość znaku zależała od kontekstu."
+          }
+        },
+        {
+          "name": "Ślady o kształcie klinów odciśnięte w glinie",
+          "category": "Pismo klinowe",
+          "icon": "🪨",
+          "explanation": "Kształt znaku powstawał od końcówki rysika.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cuneiform_Writing_on_Clay_Tablet.jpg/500px-Cuneiform_Writing_on_Clay_Tablet.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_Writing_on_Clay_Tablet.jpg",
+            "author": "Gary Todd",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Zbliżenie znaków klinowych na glinianej tabliczce.",
+            "caption": "Zbliżenie znaków klinowych na glinianej tabliczce."
+          }
+        },
+        {
+          "name": "Tabliczka z układami trójkątnych odcisków",
+          "category": "Pismo klinowe",
+          "icon": "📜",
+          "explanation": "Takie odciski tworzą znaki pisma klinowego.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cuneiform_Writing_on_Clay_Tablet.jpg/330px-Cuneiform_Writing_on_Clay_Tablet.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_Writing_on_Clay_Tablet.jpg",
+            "author": "Gary Todd",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "alt": "Starożytna tabliczka z widocznymi znakami pisma klinowego.",
+            "caption": "Starożytna tabliczka z widocznymi znakami pisma klinowego."
+          }
+        },
+        {
+          "name": "Fenicki zapis złożony ze znaków spółgłosek",
+          "category": "Pismo alfabetyczne",
+          "icon": "🔤",
+          "explanation": "Znaki oznaczały pojedyncze dźwięki, tu spółgłoski.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Epitaphe_ligne_6.png/500px-Epitaphe_ligne_6.png",
+            "source": "https://commons.wikimedia.org/wiki/File:Epitaphe_ligne_6.png",
+            "author": "Abdnr",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "alt": "Fragment napisu fenickiego z sarkofagu Ahirama.",
+            "caption": "Fragment napisu fenickiego z sarkofagu Ahirama."
+          }
+        },
+        {
+          "name": "Grecki zapis z osobną literą dla samogłoski",
+          "category": "Pismo alfabetyczne",
+          "icon": "🔡",
+          "explanation": "Grecy dodali znaki samogłosek.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dipylon_Inscription.JPG/500px-Dipylon_Inscription.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:Dipylon_Inscription.JPG",
+            "author": "Durutomo",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "alt": "Inskrypcja dipylońska, archaiczny grecki napis na naczyniu.",
+            "caption": "Inskrypcja dipylońska, archaiczny grecki napis na naczyniu."
+          }
+        }
+      ]
+    }
+  ],
+  "timelines": [
+    {
+      "title": "Kto pojawił się wcześniej?",
+      "topicIds": [
+        "0"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "60–61"
+      },
+      "prompt": "Ułóż cztery grupy pokazane w podręczniku według czasu ich pojawienia się, od najwcześniejszej.",
+      "order": [
+        "Australopitek",
+        "Człowiek zręczny (Homo habilis)",
+        "Człowiek wyprostowany (Homo erectus)",
+        "Człowiek rozumny (Homo sapiens)"
+      ],
+      "explanation": "Najwcześniej pojawiły się australopiteki, potem człowiek zręczny, człowiek wyprostowany i człowiek rozumny. To kolejność pojawiania się grup, a nie drzewo ich pokrewieństwa."
+    },
+    {
+      "topicIds": [
+        "0"
+      ],
+      "title": "Od pierwszych ludzi do stałych osad",
+      "prompt": "Wybierz karty od najwcześniejszej do najpóźniejszej.",
+      "order": [
+        "Pojawienie się człowieka rozumnego w Afryce",
+        "Rozprzestrzenianie się ludzi poza Afrykę",
+        "Początki rolnictwa w Żyznym Półksiężycu",
+        "Rozwój dużych osad rolniczych"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "60–64"
+      },
+      "explanation": "Człowiek rozumny pojawił się długo przed początkiem rolnictwa."
+    },
+    {
+      "topicIds": [
+        "0"
+      ],
+      "title": "Od ziarna do chleba",
+      "prompt": "Ułóż etapy przygotowania placka od zbioru ziarna do wypieku.",
+      "order": [
+        "Zebranie ziarna",
+        "Roztarcie ziaren na mąkę",
+        "Zmieszanie mąki z wodą i uformowanie placka",
+        "Upieczenie placka"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "63"
+      },
+      "explanation": "Najpierw potrzebne było ziarno, potem mąka i ciasto."
+    },
+    {
+      "topicIds": [
+        "1",
+        "2"
+      ],
+      "title": "Początki państw nad wielkimi rzekami",
+      "prompt": "Wybierz karty od najwcześniejszej do najpóźniejszej.",
+      "order": [
+        "Początki rolnictwa około 10 000 lat p.n.e.",
+        "Pierwsze sumeryjskie miasta-państwa około 3500 lat p.n.e.",
+        "Powstanie państwa egipskiego około 3000 lat p.n.e.",
+        "Szczyt potęgi Babilonii w XVIII wieku p.n.e."
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "64, 66–70"
+      },
+      "explanation": "Daty są przybliżone. W zapisie p.n.e. większe liczby oznaczają wcześniejsze wydarzenia."
+    },
+    {
+      "topicIds": [
+        "3"
+      ],
+      "title": "Droga bloku na piramidę",
+      "prompt": "Ułóż etapy budowy według modelu pokazanego w podręczniku.",
+      "order": [
+        "Wydobycie kamienia w kamieniołomie",
+        "Dostarczenie bloku na plac budowy",
+        "Przycięcie bloku na placu budowy",
+        "Wciągnięcie bloku po rampie"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "76"
+      },
+      "explanation": "Podręcznik pokazuje wydobycie, transport, obróbkę i wciąganie bloku po rampie."
+    },
+    {
+      "topicIds": [
+        "3"
+      ],
+      "title": "Przygotowanie mumii do pochówku",
+      "prompt": "Ułóż etapy przygotowania i pochówku zgodnie z opisem w podręczniku.",
+      "order": [
+        "Usunięcie części narządów z ciała",
+        "Zabezpieczenie ciała i owinięcie bandażami",
+        "Umieszczenie mumii w sarkofagu",
+        "Złożenie sarkofagu w grobowcu"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "75"
+      },
+      "explanation": "Model z podręcznika opisuje mumifikację, umieszczenie ciała w sarkofagu i pochówek."
+    },
+    {
+      "topicIds": [
+        "4"
+      ],
+      "title": "Od pochówku do badań",
+      "prompt": "Wybierz karty od najwcześniejszej do najpóźniejszej.",
+      "order": [
+        "Pochówek Tutenchamona",
+        "Odkrycie jego grobu przez Howarda Cartera w 1922 roku",
+        "Badanie wyposażenia grobu przez archeologów"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "78–79"
+      },
+      "explanation": "Odkryte przedmioty stały się źródłami wiedzy o dawnym Egipcie."
+    },
+    {
+      "topicIds": [
+        "5"
+      ],
+      "title": "Od obrazków do liter",
+      "prompt": "Wybierz karty od najwcześniejszej do najpóźniejszej.",
+      "order": [
+        "Najstarsze sumeryjskie zapisy obrazkowe",
+        "Rozwój pisma klinowego w Mezopotamii",
+        "Alfabet fenicki",
+        "Przejęcie alfabetu przez Greków i dodanie znaków samogłosek",
+        "Rozwój alfabetu łacińskiego"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "81–83"
+      },
+      "explanation": "Ćwiczenie śledzi przykłady z podręcznika. Różne pisma przez pewien czas istniały równolegle."
+    }
+  ],
+  "sources": [
+    {
+      "topicIds": [
+        "0"
+      ],
+      "title": "Co widać w rekonstrukcji Çatal Höyük?",
+      "text": "W rekonstrukcji przedstawionej w podręczniku domy stoją tuż obok siebie, a część wejść prowadzi przez dachy.",
+      "question": "Co na tej podstawie przemawia za stałym osadnictwem?",
+      "answer": "Gęsto stojące budynki i przygotowane wejścia wymagają wspólnej pracy. Pokazują sposób urządzenia osady. Sama rekonstrukcja nie podaje, ile osób w niej mieszkało.",
+      "source": {
+        "kind": "textbook",
+        "pages": "65"
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg/500px-Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Neolithic_buildings_in_%C3%87atalh%C3%B6y%C3%BCk.jpg",
+          "author": "Radosław Botev",
+          "license": "CC BY 3.0 pl",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+          "alt": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze.",
+          "caption": "Makieta zabudowy neolitycznej osady Çatal Höyük. Współczesna rekonstrukcja muzealna w Ankarze."
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Catal_H%C3%BCy%C3%BCk_Restoration_B.jpg/500px-Catal_H%C3%BCy%C3%BCk_Restoration_B.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Catal_H%C3%BCy%C3%BCk_Restoration_B.jpg",
+          "author": "Stipich Béla",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Wnętrze współczesnej rekonstrukcji domu z neolitycznej osady Çatal Höyük.",
+          "caption": "Wnętrze współczesnej rekonstrukcji domu z neolitycznej osady Çatal Höyük."
+        }
+      ]
+    },
+    {
+      "topicIds": [
+        "1"
+      ],
+      "title": "Dwa przepisy Hammurabiego",
+      "text": "W omówionym fragmencie kodeksu wybicie zęba osobie równej stanem skutkowało wybiciem zęba sprawcy. W innym przypadku zapisano karę pieniężną.",
+      "question": "Co porównanie przepisów mówi o prawach mieszkańców Babilonii?",
+      "answer": "Podobny czyn mógł prowadzić do różnych kar. Zależało to między innymi od pozycji społecznej poszkodowanego.",
+      "source": {
+        "kind": "textbook",
+        "pages": "69"
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/500px-Code_of_Hammurabi_Louvre_Museum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg",
+          "author": "Gil Dbd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw.",
+          "caption": "Stela z Kodeksem Hammurabiego, zabytek starobabiloński. U góry płaskorzeźba, poniżej tekst praw."
+        }
+      ]
+    },
+    {
+      "topicIds": [
+        "2"
+      ],
+      "title": "Nil w relacji Herodota",
+      "text": "Herodot przedstawiał egipskie rolnictwo jako pracę, którą ułatwiał regularny wylew rzeki. Z jego opisu wynika, że po ustąpieniu wody można było zasiać ziarno.",
+      "question": "Co można wywnioskować z tej relacji?",
+      "answer": "Rytm upraw zależał od Nilu. Porównując relację z mapą i tekstem lekcji, warto też zauważyć pracę przy kanałach, siewie i zbiorach.",
+      "source": {
+        "kind": "textbook",
+        "pages": "71"
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Harvest_Scenes%2C_Tomb_of_Menna_MET_DT207673.jpg/500px-Harvest_Scenes%2C_Tomb_of_Menna_MET_DT207673.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Harvest_Scenes,_Tomb_of_Menna_MET_DT207673.jpg",
+          "author": "Charles K. Wilkinson",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt": "Żniwa w grobowcu Menny. Współczesna kopia malowidła z Nowego Państwa, nie ilustracja konkretnego wylewu opisanego przez Herodota.",
+          "caption": "Żniwa w grobowcu Menny. Współczesna kopia malowidła z Nowego Państwa, nie ilustracja konkretnego wylewu opisanego przez Herodota."
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Egyptian_harvest.jpg/500px-Egyptian_harvest.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Egyptian_harvest.jpg",
+          "author": "Anonymous Egyptian tomb artist(s)",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "alt": "Zbiór papirusu w malowidle z epoki Ramessydów. Przykład prac przy roślinach nadrzecznych.",
+          "caption": "Zbiór papirusu w malowidle z epoki Ramessydów. Przykład prac przy roślinach nadrzecznych."
+        }
+      ]
+    },
+    {
+      "topicIds": [
+        "3"
+      ],
+      "title": "Przekrój piramidy Cheopsa",
+      "text": "Na przekroju w podręczniku zaznaczono wejście, korytarze i kilka komór ukrytych wewnątrz budowli.",
+      "question": "Jakiego szczegółu z przekroju nie poznasz, patrząc tylko na piramidę z zewnątrz?",
+      "answer": "Z zewnątrz widać kształt i wielkość piramidy. Przekrój pomaga ustalić położenie komór i to, jak łączą się z wejściem.",
+      "source": {
+        "kind": "textbook",
+        "pages": "76"
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Great_Pyramid_S-N_Diagram.svg/500px-Great_Pyramid_S-N_Diagram.svg.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_S-N_Diagram.svg",
+          "author": "Flanker",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Współczesny schemat przekroju starożytnej piramidy Cheopsa. Numery oznaczają m.in. wejścia, korytarze i komory.",
+          "caption": "Współczesny schemat przekroju starożytnej piramidy Cheopsa. Numery oznaczają m.in. wejścia, korytarze i komory."
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg/500px-The_Great_Pyramid_of_Giza_%28Pyramid_of_Cheops_or_Khufu%29_%2814793442184%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14793442184).jpg",
+          "author": "Jorge Láscar from Melbourne, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "alt": "Piramida Cheopsa widziana z zewnątrz. Porównaj to zdjęcie z przekrojem.",
+          "caption": "Piramida Cheopsa widziana z zewnątrz. Porównaj to zdjęcie z przekrojem."
+        }
+      ]
+    },
+    {
+      "topicIds": [
+        "4"
+      ],
+      "title": "Czego można się dowiedzieć ze złotej maski?",
+      "text": "W grobie Tutenchamona odnaleziono złotą maskę, trumny oraz przedmioty codziennego użytku.",
+      "question": "Co maska mówi o pracy dawnych rzemieślników?",
+      "answer": "Materiał i zdobienia świadczą o umiejętności obróbki złota i innych materiałów. Wygląd maski nie musi być dokładnym portretem faraona.",
+      "source": {
+        "kind": "textbook",
+        "pages": "78–79"
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/500px-Golden_mask_of_Tutankhamun.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+          "author": "Thomas Clouet",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo.",
+          "caption": "Złota maska Tutenchamona z jego grobowca, Nowe Państwo."
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chariot_of_Tutankhamun.jpg/500px-Chariot_of_Tutankhamun.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chariot_of_Tutankhamun.jpg",
+          "author": "Heidi Kontkanen",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt": "Rydwan z wyposażenia grobowca Tutenchamona.",
+          "caption": "Rydwan z wyposażenia grobowca Tutenchamona."
+        }
+      ]
+    },
+    {
+      "topicIds": [
+        "5"
+      ],
+      "title": "Znak na tabliczce handlowej",
+      "text": "Podręcznik pokazuje sumeryjskie tabliczki, na których obrazki oznaczały towary, a dodatkowe znaki zapisywały ich ilość.",
+      "question": "Dlaczego kupiec mógł potrzebować jednocześnie obrazka i znaków liczby?",
+      "answer": "Obrazek mówił, co zapisano, a liczba informowała, ile tego było. Zapis pomagał sprawdzić dostawę bez zapamiętywania całej umowy.",
+      "source": {
+        "kind": "textbook",
+        "pages": "81–82"
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg/500px-Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg",
+          "author": "",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt": "Gliniana tabliczka z zapisem dotyczącym wydawania jęczmienia i płaskurki, schyłek IV tysiąclecia p.n.e.",
+          "caption": "Gliniana tabliczka z zapisem dotyczącym wydawania jęczmienia i płaskurki, schyłek IV tysiąclecia p.n.e."
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Numerical_and_proto_cuneiforms_tablets_-_Oriental_Institute.jpg/500px-Numerical_and_proto_cuneiforms_tablets_-_Oriental_Institute.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Numerical_and_proto_cuneiforms_tablets_-_Oriental_Institute.jpg",
+          "author": "Original: Daderot Derivative work : Zunkir",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt": "Starożytne tabliczki z Mezopotamii. W zestawie widać zapis liczbowy i przykłady wczesnego pisma.",
+          "caption": "Starożytne tabliczki z Mezopotamii. W zestawie widać zapis liczbowy i przykłady wczesnego pisma."
+        }
+      ]
+    }
+  ],
+  "sourceCoverage": {
+    "imageCount": 16,
+    "chapters": [
+      {
+        "title": "Z najdawniejszych dziejów",
+        "pages": "60–88"
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "title": "Życie w prehistorii",
+      "topicIds": [
+        "0"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "60–65"
+      },
+      "labels": [
+        "Pojęcie",
+        "Opis"
+      ],
+      "pairs": [
+        [
+          "Koczownictwo",
+          "Wędrówki w poszukiwaniu pożywienia."
+        ],
+        [
+          "Osiadły tryb życia",
+          "Stałe zamieszkanie, np. przy polach."
+        ],
+        [
+          "Homo habilis",
+          "Człowiek zręczny, w podręczniku powiązany z wyrabianiem prostych narzędzi."
+        ],
+        [
+          "Rewolucja neolityczna",
+          "Przemiany związane z początkiem rolnictwa i hodowli."
+        ]
+      ]
+    },
+    {
+      "title": "Miasta i wynalazki Mezopotamii",
+      "topicIds": [
+        "1"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "66–69"
+      },
+      "labels": [
+        "Pojęcie",
+        "Opis"
+      ],
+      "pairs": [
+        [
+          "Zikkurat",
+          "Schodkowa budowla świątynna."
+        ],
+        [
+          "Kodeks Hammurabiego",
+          "Zbiór praw Babilonii."
+        ],
+        [
+          "Kanał nawadniający",
+          "Doprowadzał wodę na pola oddalone od rzeki."
+        ],
+        [
+          "System sześćdziesiętny",
+          "Pozostawił ślad w podziale godziny na 60 minut."
+        ]
+      ]
+    },
+    {
+      "title": "Kto co robił w Egipcie?",
+      "topicIds": [
+        "2"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "72–73"
+      },
+      "labels": [
+        "Grupa",
+        "Zajęcie"
+      ],
+      "pairs": [
+        [
+          "Kapłani",
+          "Prowadzenie obrzędów w świątyniach."
+        ],
+        [
+          "Urzędnicy",
+          "Pomoc w zarządzaniu państwem i prowadzenie zapisów."
+        ],
+        [
+          "Rzemieślnicy",
+          "Wyrób potrzebnych przedmiotów, np. naczyń."
+        ],
+        [
+          "Chłopi",
+          "Siew zbóż i zbieranie plonów."
+        ]
+      ]
+    },
+    {
+      "title": "Wierzenia i pochówek",
+      "topicIds": [
+        "3"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "74–76"
+      },
+      "labels": [
+        "Pojęcie",
+        "Znaczenie"
+      ],
+      "pairs": [
+        [
+          "Ra",
+          "Egipski bóg słońca."
+        ],
+        [
+          "Ozyrys",
+          "Bóg związany ze światem zmarłych."
+        ],
+        [
+          "Sarkofag",
+          "Trumna lub osłona trumny używana podczas pochówku."
+        ],
+        [
+          "Mumifikacja",
+          "Zabezpieczanie ciała przed rozkładem."
+        ]
+      ]
+    },
+    {
+      "title": "Dolina Królów i znaleziska",
+      "topicIds": [
+        "4"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "78–79"
+      },
+      "labels": [
+        "Hasło",
+        "Opis"
+      ],
+      "pairs": [
+        [
+          "Howard Carter",
+          "Archeolog, który w 1922 r. odkrył grobowiec."
+        ],
+        [
+          "Tutenchamon",
+          "Faraon pochowany w odkrytym grobowcu."
+        ],
+        [
+          "Złota maska",
+          "Jeden z najsłynniejszych przedmiotów odkrytych w grobie."
+        ],
+        [
+          "Dolina Królów",
+          "Miejsce pochówku wielu władców niedaleko Luksoru."
+        ]
+      ]
+    },
+    {
+      "title": "Rodzaje pisma",
+      "topicIds": [
+        "5"
+      ],
+      "source": {
+        "kind": "textbook",
+        "pages": "80–83"
+      },
+      "labels": [
+        "Rodzaj lub znak",
+        "Cecha"
+      ],
+      "pairs": [
+        [
+          "Piktogram",
+          "Obrazek przedstawiający rzecz lub pojęcie."
+        ],
+        [
+          "Pismo klinowe",
+          "Znaki odciskane rysikiem w miękkiej glinie."
+        ],
+        [
+          "Alfabet fenicki",
+          "Litery oznaczające spółgłoski."
+        ],
+        [
+          "Alfabet grecki",
+          "Grecy dodali znaki samogłosek do alfabetu przejętego od Fenicjan."
+        ],
+        [
+          "Alfabet łaciński",
+          "Alfabet stosowany dziś m.in. w zapisie polszczyzny."
+        ]
+      ]
+    }
+  ]
+}
