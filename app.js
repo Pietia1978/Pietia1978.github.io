@@ -477,7 +477,7 @@ function foodDraw() {
   }
   if (webPlacement) el('h4', 'Etap 2. Połącz karty strzałkami');
   el('p', 'Wybierz pokarm, a potem organizm, który go zjada. Połącz karty ' +
-    foodTask.edges.length + ' strzałkami.');
+    foodTask.edges.length + ' strzałkami. Aby usunąć połączenie, dotknij strzałki.');
   const checkRow = el('div', '');
   checkRow.className = 'web-check-row';
   let firstLinks;
@@ -514,7 +514,10 @@ function foodDraw() {
   feedback.setAttribute('role', 'status');
 
   const view = drawFoodWebBoard(panel, webPlacement?.columns || foodWebColumns(foodTask.edges),
-    foodWebCard, Boolean(webPlacement));
+    foodWebCard, Boolean(webPlacement), index => {
+      removeLink(index);
+      view.focusFirstCard({ preventScroll: true });
+    });
   const linksHeading = el('h4', 'Twoje połączenia');
   const linksList = el('ul', '');
   linksList.className = 'web-links';
@@ -527,6 +530,7 @@ function foodDraw() {
 
   function foodWebCard(key, parent) {
     return foodCard(key, parent, () => {
+      view.clearArrowSelection();
       if (foodSelected === null) {
         foodSelected = key;
         foodMessage = 'Wybierz organizm, który zjada: ' + name(key) + '.';
@@ -550,6 +554,15 @@ function foodDraw() {
     });
   }
 
+  function removeLink(index) {
+    const [[a, b]] = foodLinks.splice(index, 1);
+    view.clearArrowSelection();
+    checked = false;
+    result.textContent = '';
+    foodMessage = 'Usunięto: ' + name(a) + ' → ' + name(b) + '.';
+    refresh();
+  }
+
   function refresh() {
     feedback.textContent = foodMessage;
     const verdicts = checked ? foodLinks.map(isCorrectLink) : [];
@@ -561,11 +574,7 @@ function foodDraw() {
       const verdict = checked ? (verdicts[index] ? ' (poprawne)' : ' (błędne)') : '';
       el('span', name(a) + ' → ' + name(b) + verdict, row);
       const remove = btn('Usuń', () => {
-        foodLinks.splice(index, 1);
-        checked = false;
-        result.textContent = '';
-        foodMessage = 'Usunięto: ' + name(a) + ' → ' + name(b) + '.';
-        refresh();
+        removeLink(index);
         (linksList.children[index] || linksList.lastElementChild)?.querySelector('button').focus();
         if (!linksList.children.length) check.focus();
       }, row);

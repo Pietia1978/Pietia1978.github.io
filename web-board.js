@@ -128,7 +128,7 @@ function drawFoodWebPlacement(parent, placement, keys, makeCard, onComplete) {
   }
 }
 
-function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
+function drawFoodWebBoard(parent, groups, makeCard, labelColumns, onRemove) {
   const { board, columns } = createFoodWebGrid(parent, groups.length, labelColumns);
   const cards = new Map();
   const tiers = new Map();
@@ -161,6 +161,16 @@ function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
     defs.append(marker);
   }
   graph.append(defs);
+  let selectedLink = null;
+  let anchor;
+  let done = false;
+  const remove = btn('Usuń strzałkę', () => {
+    const index = links.indexOf(selectedLink);
+    if (!done && index >= 0) onRemove(index);
+  }, board);
+  remove.className = 'web-arrow-remove';
+  remove.hidden = true;
+
   const paths = document.createElementNS(webSvgNamespace, 'g');
   graph.append(paths);
 
@@ -178,18 +188,45 @@ function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
       }];
     }));
     paths.replaceChildren();
-    links.forEach(([from, to], index) => {
+    links.forEach((link, index) => {
+      const [from, to] = link;
       const a = rectangles.get(from);
       const b = rectangles.get(to);
       const offset = tiers.get(to) - tiers.get(from);
       const path = document.createElementNS(webSvgNamespace, 'path');
-      path.setAttribute('d', foodWebArrowPath(a, b, offset, bounds.height, index));
+      const shape = foodWebArrowPath(a, b, offset, bounds.height, index);
+      path.setAttribute('d', shape);
       const status = verdicts[index] === undefined ? 'unchecked'
         : (verdicts[index] ? 'correct' : 'incorrect');
       path.setAttribute('stroke', arrowColors[status]);
       path.setAttribute('marker-end', 'url(#web-board-arrow-' + status + ')');
+      path.classList.toggle('web-arrow-selected', link === selectedLink);
       paths.append(path);
+
+      if (!done) {
+        const target = document.createElementNS(webSvgNamespace, 'path');
+        target.setAttribute('d', shape);
+        target.classList.add('web-arrow-target');
+        target.addEventListener('click', event => {
+          selectedLink = selectedLink === link ? null : link;
+          const currentBounds = board.getBoundingClientRect();
+          anchor = { x: event.clientX - currentBounds.left, y: event.clientY - currentBounds.top };
+          remove.setAttribute('aria-label', 'Usuń strzałkę: ' +
+            pack.food.nodes[from].name + ' → ' + pack.food.nodes[to].name);
+          drawArrows();
+        });
+        paths.append(target);
+      }
     });
+    remove.hidden = selectedLink === null;
+    if (!remove.hidden) {
+      const viewport = board.parentElement.getBoundingClientRect();
+      const left = Math.max(0, viewport.left - bounds.left);
+      const right = Math.min(bounds.width, viewport.right - bounds.left);
+      const position = Math.max(left, Math.min(anchor.x, right - remove.offsetWidth));
+      remove.style.left = position + 'px';
+      remove.style.top = Math.max(0, Math.min(anchor.y + 10, bounds.height - remove.offsetHeight)) + 'px';
+    }
   }
 
   foodWebResizeObserver = new ResizeObserver(drawArrows);
@@ -197,9 +234,12 @@ function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
   for (const card of cards.values()) foodWebResizeObserver.observe(card);
 
   return {
-    focusFirstCard() { cards.values().next().value.focus(); },
-    update(nextLinks, selected, done, nextVerdicts) {
+    focusFirstCard(options) { cards.values().next().value.focus(options); },
+    clearArrowSelection() { selectedLink = null; },
+    update(nextLinks, selected, completed, nextVerdicts) {
       links = nextLinks;
+      done = completed;
+      if (done || !links.includes(selectedLink)) selectedLink = null;
       verdicts = nextVerdicts;
       updateWebCards(cards, selected, done);
       drawArrows();

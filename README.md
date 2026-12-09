@@ -1,4 +1,4 @@
-# Odkrywcy przyrody · PWA v34
+# Odkrywcy przyrody · PWA v35
 
 Rozpakuj ZIP. Do uruchomienia na komputerze wejdź do katalogu z `index.html`, uruchom `python -m http.server 8000` i otwórz `http://localhost:8000/`. Na iPadzie udostępnij katalog przez HTTPS i otwórz stronę w Safari. Aplikację można dodać do ekranu początkowego z menu udostępniania. Pierwsze otwarcie i zapisanie zasobów wymagają połączenia. Przy aktualizacji opublikuj cały zestaw plików pod dotychczasowym adresem i ponownie otwórz stronę z połączeniem.
 
@@ -14,7 +14,7 @@ Import przez **Pakiety treści** zastępuje pakiet wybranego przedmiotu. Zadania
 
 ## Sieci pokarmowe
 
-W aktywności „Sieci pokarmowe - wersja łatwa” ilustrowane karty są ułożone w kolumnach. Dotknij karty pokarmu, a potem karty organizmu, który go zjada. Nowa strzałka jest czarna. Po sprawdzeniu poprawne strzałki są zielone, a błędne czerwone. Po zmianie połączeń strzałki wracają do czerni do kolejnego sprawdzenia. Strzałka narysowana w przeciwnym kierunku zastępuje poprzednią. Połączenie możesz usunąć z listy pod planszą. Gdy plansza jest szersza od ekranu, przewiń ją w bok.
+W aktywności „Sieci pokarmowe - wersja łatwa” ilustrowane karty są ułożone w kolumnach. Dotknij karty pokarmu, a potem karty organizmu, który go zjada. Nowa strzałka jest czarna. Po sprawdzeniu poprawne strzałki są zielone, a błędne czerwone. Po zmianie połączeń strzałki wracają do czerni do kolejnego sprawdzenia. Strzałka narysowana w przeciwnym kierunku zastępuje poprzednią. Aby usunąć połączenie na planszy, dotknij strzałki, a następnie przycisku „Usuń strzałkę”. Połączenie możesz też usunąć z listy pod planszą. Gdy plansza jest szersza od ekranu, przewiń ją w bok.
 
 W wersji trudnej najpierw wybierz kartę i wskaż kolumnę. Numer kolumny odpowiada liczbie kart w najdłuższym łańcuchu, który kończy się na tej karcie. Sprawdź rozmieszczenie wszystkich kart, a potem zbuduj sieć strzałek. Importowane sieci z cyklem są dostępne w wersji łatwej.
 
