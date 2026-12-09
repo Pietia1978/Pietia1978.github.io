@@ -481,11 +481,14 @@ function foodDraw() {
   const checkRow = el('div', '');
   checkRow.className = 'web-check-row';
   let firstLinks;
+  let checked = false;
+  const isCorrectLink = ([from, to]) =>
+    foodTask.edges.some(([a, b]) => a === from && b === to);
   const check = btn('Sprawdź sieć', () => {
     if (foodDone) return;
     if (foodLinks.length) firstLinks ??= [...foodLinks];
-    const good = foodLinks.filter(([a, b]) =>
-      foodTask.edges.some(([x, y]) => x === a && y === b)).length;
+    checked = true;
+    const good = foodLinks.filter(isCorrectLink).length;
     if (good === foodTask.edges.length && good === foodLinks.length) {
       recordFoodSuccess();
       result.textContent = foodMessage;
@@ -500,6 +503,7 @@ function foodDraw() {
     } else {
       result.textContent = 'Poprawne połączenia: ' + good + '. Do usunięcia lub zmiany: ' +
         (foodLinks.length - good) + '. Brakujące: ' + (foodTask.edges.length - good) + '.';
+      refresh();
     }
   }, checkRow);
   const result = el('p', '', checkRow);
@@ -533,9 +537,13 @@ function foodDraw() {
         else if (foodLinks.some(([a, b]) => a === source && b === key)) {
           foodMessage = 'To połączenie już istnieje.';
         } else {
+          const reverseIndex = foodLinks.findIndex(([a, b]) => a === key && b === source);
+          if (reverseIndex >= 0) foodLinks.splice(reverseIndex, 1);
           foodLinks.push([source, key]);
+          checked = false;
           result.textContent = '';
-          foodMessage = 'Dodano: ' + name(source) + ' → ' + name(key) + '.';
+          foodMessage = (reverseIndex >= 0 ? 'Zmieniono kierunek: ' : 'Dodano: ') +
+            name(source) + ' → ' + name(key) + '.';
         }
       }
       refresh();
@@ -544,14 +552,17 @@ function foodDraw() {
 
   function refresh() {
     feedback.textContent = foodMessage;
-    view.update(foodLinks, foodSelected, foodDone);
+    const verdicts = checked ? foodLinks.map(isCorrectLink) : [];
+    view.update(foodLinks, foodSelected, foodDone, verdicts);
     linksHeading.textContent = 'Twoje połączenia (' + foodLinks.length + ')';
     linksList.replaceChildren();
     foodLinks.forEach(([a, b], index) => {
       const row = el('li', '', linksList);
-      el('span', name(a) + ' → ' + name(b), row);
+      const verdict = checked ? (verdicts[index] ? ' (poprawne)' : ' (błędne)') : '';
+      el('span', name(a) + ' → ' + name(b) + verdict, row);
       const remove = btn('Usuń', () => {
         foodLinks.splice(index, 1);
+        checked = false;
         result.textContent = '';
         foodMessage = 'Usunięto: ' + name(a) + ' → ' + name(b) + '.';
         refresh();

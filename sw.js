@@ -1,4 +1,4 @@
-const CACHE = 'odkrywcy-v33';
+const CACHE = 'odkrywcy-v34';
 const FILES = ['./', 'index.html', 'app.js', 'icons.js', 'answer-summary.js', 'class-photo.js', 'history.js', 'progress.js', 'pairs.js', 'flashcards.js', 'web-board.js', 'styles.css', 'pack.json', 'history-pack.json', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', event => {

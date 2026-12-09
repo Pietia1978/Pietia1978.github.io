@@ -147,21 +147,25 @@ function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
   graph.setAttribute('aria-hidden', 'true');
   board.append(graph);
   const defs = document.createElementNS(webSvgNamespace, 'defs');
-  const marker = document.createElementNS(webSvgNamespace, 'marker');
-  for (const [key, value] of Object.entries({
-    id: 'web-board-arrow', viewBox: '0 0 10 10', refX: '9', refY: '5',
-    markerWidth: '7', markerHeight: '7', orient: 'auto'
-  })) marker.setAttribute(key, value);
-  const tip = document.createElementNS(webSvgNamespace, 'path');
-  tip.setAttribute('d', 'M0 0 L10 5 L0 10 Z');
-  tip.setAttribute('fill', '#a47527');
-  marker.append(tip);
-  defs.append(marker);
+  const arrowColors = { unchecked: '#000', correct: '#16723c', incorrect: '#b42318' };
+  for (const [status, color] of Object.entries(arrowColors)) {
+    const marker = document.createElementNS(webSvgNamespace, 'marker');
+    for (const [key, value] of Object.entries({
+      id: 'web-board-arrow-' + status, viewBox: '0 0 10 10', refX: '9', refY: '5',
+      markerWidth: '7', markerHeight: '7', orient: 'auto'
+    })) marker.setAttribute(key, value);
+    const tip = document.createElementNS(webSvgNamespace, 'path');
+    tip.setAttribute('d', 'M0 0 L10 5 L0 10 Z');
+    tip.setAttribute('fill', color);
+    marker.append(tip);
+    defs.append(marker);
+  }
   graph.append(defs);
   const paths = document.createElementNS(webSvgNamespace, 'g');
   graph.append(paths);
 
   let links = [];
+  let verdicts = [];
   function drawArrows() {
     const bounds = board.getBoundingClientRect();
     if (!bounds.width || !bounds.height) return;
@@ -180,7 +184,10 @@ function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
       const offset = tiers.get(to) - tiers.get(from);
       const path = document.createElementNS(webSvgNamespace, 'path');
       path.setAttribute('d', foodWebArrowPath(a, b, offset, bounds.height, index));
-      path.setAttribute('marker-end', 'url(#web-board-arrow)');
+      const status = verdicts[index] === undefined ? 'unchecked'
+        : (verdicts[index] ? 'correct' : 'incorrect');
+      path.setAttribute('stroke', arrowColors[status]);
+      path.setAttribute('marker-end', 'url(#web-board-arrow-' + status + ')');
       paths.append(path);
     });
   }
@@ -191,8 +198,9 @@ function drawFoodWebBoard(parent, groups, makeCard, labelColumns) {
 
   return {
     focusFirstCard() { cards.values().next().value.focus(); },
-    update(nextLinks, selected, done) {
+    update(nextLinks, selected, done, nextVerdicts) {
       links = nextLinks;
+      verdicts = nextVerdicts;
       updateWebCards(cards, selected, done);
       drawArrows();
     }

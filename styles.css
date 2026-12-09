@@ -127,7 +127,7 @@ button:focus-visible, select:focus-visible, summary:focus-visible, input:focus-v
   height: 100%;
   pointer-events: none;
 }
-.web-board-arrows g { fill: none; stroke: #a47527; stroke-width: 2.5; stroke-linejoin: round; }
+.web-board-arrows g { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
 .web-feedback { min-height: 1.5em; }
 .class-example {
   display: flex;
